@@ -1,4 +1,4 @@
-# CausalRadar 日报 - 2026-12-04
+# CausalRadar 日报 - 2026-12-05
 
 - 新增条目数：**30**
 - 数据源：arXiv / Semantic Scholar /（可选）Google Scholar
@@ -8,399 +8,311 @@
 
 ## 今日新增（按相关度排序）
 
-### 1. Targeted/Double Machine Learning for Bounds on the Conditional Probability of Benefit
+### 1. Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation
 
-- 作者：Jiacheng Ge, Iván Díaz｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**10.37**
-- 链接：https://arxiv.org/abs/2612.04306v1
-
-> 命中：hit_method=['double machine learning']；hit_title=['double machine learning']；hit_abstract=['treatment effect']
-
-### 背景/问题
-Personalized decision making requires knowing more than whether individuals within particular covariate strata benefit on average. Other features of the individual treatment effect distribution can also be informative, for instance the proportions of individuals who benefit and who are harmed within covariate strata.
-
-### 方法
-We leverage recent developments in targeted/double machine learning to propose two cross-fitted estimators for these bounds: a plug-in estimator where the identified components are first estimated and then plugged into the maxima and minima, and a direct estimator that targets smooth approximations to the maxima and minima.
-
-### 实验/数据
-We study their finite-sample behavior in a simulation with latent confounding in the observational arm. In the primary simulation, plug-in estimation attains a smaller integrated mean-squared error at every sample size.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-We illustrate the use of the estimators in an application to the Women's Health Initiative (WHI) study, where the plug-in estimator produces narrower estimated probability-of-benefit intervals on average than those from the smoothed and trial-only estimators for a harmonized five-year global-index outcome.
-
-### 2. Grounded Policy Learning for Computer Use Agents
-
-- 作者：Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**8.37**
-- 链接：https://arxiv.org/abs/2612.04357v1
-
-> 命中：hit_title=['policy learning']；hit_abstract=['policy learning']
-
-### 背景/问题
-Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen.
-
-### 方法
-Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task.
-
-### 实验/数据
-未在摘要中明确给出。
-
-### 结果
-With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.
-
-### 3. Lightning Context Parallel
-
-- 作者：Aryan V S, Guande He, Tianpei Gu, Nan Liu, Chris Rockwell, Yanke Song, Xun Huang｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**6.87**
-- 链接：https://arxiv.org/abs/2612.04363v1
-
-> 命中：hit_scenario=['ads']；hit_abstract=['CATE']
-
-### 背景/问题
-Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream.
-
-### 方法
-We present Lightning Context Parallel (LCP), which fuses this communication into a single FlashAttention-4 kernel supporting Ulysses, K/V all-gather, pass-Q, and unified CP algorithms.
-
-### 实验/数据
-Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-Project Page: https://a-r-r-o-w.github.io/lightning-context-parallel/
-
-### 4. Entanglement-enhanced multimode boson bunching
-
-- 作者：Léo Pioge, Nicolas J. Cerf, Leonardo Novo｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.87**
-- 链接：https://arxiv.org/abs/2612.04308v1
+- 作者：Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia, Alvaro A. Cardenas, Yuyin Zhou｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.87**
+- 链接：https://arxiv.org/abs/2612.06248v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-Boson bunching is a paradigmatic signature of quantum interference and is typically maximal when photons are indistinguishable in all internal degrees of freedom. This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode.
+Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently.
 
 ### 方法
-We identify the mechanism responsible for this enhancement, in particular the fact that entanglement in the input state leads to modified suppression laws in the Fourier interferometer.
+However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices. On MedSegFM, the public five-modality benchmark used for training, the slice-wise model leads the evaluated models using public medical training data, with 77.8 mean semantic Dice and 40.5 mean instance F1.
 
 ### 实验/数据
-This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode. Accordingly, in multiphoton experiments, the probability that all photons exit an interferometer within a given subset of modes has been viewed as a potential experimental witness of indistinguishability, which may be suited for validating large-scale quantum interferometry experiments.
+However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. On MedSegFM, the public five-modality benchmark used for training, the slice-wise model leads the evaluated models using public medical training data, with 77.8 mean semantic Dice and 40.5 mean instance F1. Without further fine-tuning, it attains the highest Dice among all evaluated text-prompted models on external CT and magnetic resonance datasets, and it segments organs in positron emission tomography, where training provides labels only for lesions, far more accurately than every baseline.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We identify the mechanism responsible for this enhancement, in particular the fact that entanglement in the input state leads to modified suppression laws in the Fourier interferometer.
+Its accuracy changes by only 2.1 Dice points across three CT intensity conversions, whereas baselines adapted on the same data lose up to 37.0.
 
-### 5. Cubic Love numbers of Schwarzschild black holes: symmetry and general multipoles
+### 2. A rotating black-hole mimicker at all spins: the black shell, its thermodynamics and its electromagnetic observables
 
-- 作者：Julio Parra-Martinez, Alessandro Podo｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.87**
-- 链接：https://arxiv.org/abs/2612.04246v1
+- 作者：Ulf Danielsson, Suvendu Giri｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.87**
+- 链接：https://arxiv.org/abs/2612.06195v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-Schwarzschild black holes have zero static Love numbers at linear and quadratic order and a spurionic symmetry of the time-independent sector of General Relativity explains their naturalness and the absence of running. If in addition the response is analytic in the mass around $M=0$, the same argument implies their vanishing.
+Testing whether the dark compact objects we observe are Kerr black holes requires concrete alternatives. The black shell, motivated by string theory, is one such horizonless black-hole mimicker.
 
 ### 方法
-未在摘要中明确给出。
+The multipole moments of the spacetime outside it are larger than those of a Kerr black hole with the same mass and spin, the quadrupole by $17\%$ at low spin, and they approach Kerr's in the extremal limit.
 
 ### 实验/数据
-This confirms the 15PN result and extends it to general cubic Love numbers in the electric sector, including the three leading operators coupling two $\ell=2$ and two $\ell=3$ fields, which enter at 13PN.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-All cubic Love numbers not forced to vanish by axisymmetry are nonzero and of natural size.
+For a black shell spinning faster than about $χ=0.7$ and viewed at an inclination above about $55^\circ$, no Kerr black hole matches the shape of its ring within the precision forecast for space very-long-baseline interferometry.
 
-### 6. The Exact M5-brane Superconformal Index
+### 3. Differentiable 3D Quantum Transport Beyond Potentials
 
-- 作者：Mathew Bullimore, Rishi Mouland｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.87**
-- 链接：https://arxiv.org/abs/2612.04211v1
+- 作者：Eshwar R A, Shreyus Goutham Kumar｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.87**
+- 链接：https://arxiv.org/abs/2612.06186v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-The superconformal index of the six-dimensional $(2,0)$ theory on $N$ M5-branes has been evaluated only in special limits, or to low orders. We propose an exact formula for it, for every $N$ and generic fugacities: a single explicit sum over $N$ nested Young diagrams, with no integral left to do.
+The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions.
 
 ### 方法
-We propose an exact formula for it, for every $N$ and generic fugacities: a single explicit sum over $N$ nested Young diagrams, with no integral left to do.
+We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling.
 
 ### 实验/数据
-未在摘要中明确给出。
+We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Code and data are available at https://github.com/eshwarRA/diff-negf-3d
 
 ### 结果
-未在摘要中明确给出。
+In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Details are given in three companion papers.
+Code and data are available at https://github.com/eshwarRA/diff-negf-3d
 
-### 7. Grab, Drop, Glue: Formalizing Deep Learning's Data Flows
+### 4. ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
 
-- 作者：Vincent Abbott, Gioele Zardini｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04311v1
+- 作者：Ziqi Ye, Zepeng Xin, Zhen Zou, Danfeng Li, Ziyang Gong, Hongruixuan Chen, Di Wang, Xiaoxing Hu 等｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06315v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis.
+Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks.
 
 ### 方法
-Deep learning models implement a mathematical function. Indeed, models exhibit additional atypical data transfer dynamics, reusing values and even employing LIFO tapes as in UNets. In this work, we introduce the heterogeneous taped category to capture these dynamics formally, bringing us closer to developing a mathematically tractable form of deep learning models.
+Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer.
 
 ### 实验/数据
-Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Indeed, models exhibit additional atypical data transfer dynamics, reusing values and even employing LIFO tapes as in UNets.
+Its Memory-Efficient Regional Hybrid Attention (MERHA) decouples unmasked global visual context from spatially restricted regional text access, fusing both branches exactly via online log-sum-exp partition statistics without materializing dense joint masks. We also construct ControlEarth-4K, a dataset of 161,012 $4096\times4096$ EO images paired with dense semantic maps. These results establish controllable 4K synthesis as an effective data augmentation resource for Earth observation.
 
 ### 结果
-Functions are broadcast over additional axes, load parameters, save values for backpropagation, and in some cases have random aspects and are hence better described as Markov processes.
+With fixed real training sets, adding four times as many synthetic images improves all six evaluated downstream tasks under both in-domain and few-shot settings, and improves segmentation across four domain transfer directions.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-In this work, we introduce the heterogeneous taped category to capture these dynamics formally, bringing us closer to developing a mathematically tractable form of deep learning models.
+Our project homepage is available at https://conquer997.github.io/ControlEarth/.
 
-### 8. Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes
+### 5. Low-entanglement tensor-network reservoir computing with memory provided by width
 
-- 作者：Daniel Marín Pina, Stefano Rinaldi, Michela Mapelli, Christian Burt, Víctor López Oller｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04307v1
+- 作者：Ryo Sakai, Kohei Suzuki｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06309v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question.
+We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end.
 
 ### 方法
-Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. The combined model is strongly preferred over purely isolated ($\ln\mathcal{B}=5.1$) and purely dynamical ($\ln\mathcal{B}=8.4$) models.
+未在摘要中明确给出。
 
 ### 实验/数据
-The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Our simulations indicate that $71_{-16}^{+11}\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\%$ of the detected sample. If $\sim16\%$ of stars form in low-mass bound clusters, clusters are $\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs.
+We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC).
 
 ### 结果
-Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.
+The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.
 
-### 9. Singleton Higson Coronas and Coarse Ends of Polish Groups
+### 6. MINDI: The Missing Instance Dimension in Visual Foundation Models
 
-- 作者：Hussain Al-Rasheed｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04289v1
+- 作者：Florent Chiaroni, Ola Ahmad｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06304v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-We prove that a Polish group has a singleton full Higson corona for its intrinsic left coarse structure if and only if it is not locally coarsely bounded. The corona uses all bounded slowly oscillating functions modulo functions vanishing at infinity relative to the coarsely bounded sets, without continuity or measurability assumptions.
+Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category.
 
 ### 方法
-For Polish groups generated by a coarsely bounded set and containing an open coarsely bounded commensurated subgroup, a locally finite coset model transfers the Stallings--Abels splitting criterion and the classical end-space classification.
+Modern visual foundation models have demonstrated remarkable semantic representation capabilities. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities.
 
 ### 实验/数据
-未在摘要中明确给出。
+Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality.
 
 ### 结果
-未在摘要中明确给出。
+Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Semidirect-product examples illustrate the role of a non-normal commensurated subgroup.
+Code will be made publicly available.
 
-### 10. Primes between consecutive real powers under the Riemann hypothesis
+### 7. Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs
 
-- 作者：Balakrishnan Varadarajan｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04283v1
+- 作者：Caleb Lammers, Juan I. Espinoza-Retamal, Joshua N. Winn｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06296v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Assume the Riemann hypothesis. We prove that, for every real $x \ge 1$ and every $α\ge 2.2158$, the interval $[x^α,(x+1)^α]$ contains a prime.
+Planetary systems that formed in a common plane can become misaligned through planet-planet scattering, secular interactions, and other dynamical disruptions. Although compact systems of small planets are known to be coplanar in general, much less is known about the geometry of systems with multiple giant planets.
 
 ### 方法
-We also give a simpler one-term proof for $α\ge 2.218$, quantify a limitation of the present explicit-formula-Brun-Titchmarsh framework, and show, again under RH, that the exponent $11/5$ for all real $x \ge 1$ would follow from an Oppermann verification through $2.6 \cdot 10^{15}$.
+Thus, despite the substantial eccentricities in many of these systems, giant-planet pairs tend to be well aligned, with lower mutual inclinations than predicted by some models of planet-planet scattering.
 
 ### 实验/数据
-未在摘要中明确给出。
+Here, we combine time-series astrometry from the Gaia mission's fourth data release with $15{,}000$ previously published radial-velocity measurements to constrain the mutual inclinations of $34$ giant-planet pairs.
 
 ### 结果
-To our knowledge, this improves the best previously established exponent for all real $x \ge 1$, namely $2.25$, due to Chamberland and Straub, and their indicated refinement $2.2253$.
+Giant planets are generally well-aligned: all $15$ planet pairs with measurement precision better than $10^\circ$ have $i_\mathrm{mut} < 25^\circ$.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Finally, we describe an independently checkable prime-chain certificate for the corresponding direct computation.
+Thus, despite the substantial eccentricities in many of these systems, giant-planet pairs tend to be well aligned, with lower mutual inclinations than predicted by some models of planet-planet scattering.
 
-### 11. Markov equivalence class sizes of affine preferential attachment graphs
+### 8. QAPT: Question-Aware Path Tracing for Vision-Language Models
 
-- 作者：Rafael Engel, Dominik Schmid｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04250v1
-
-> 命中：hit_abstract=['causal inference']
-
-### 背景/问题
-In causal inference, directed acyclic graphs are generally only identified up to Markov equivalence. We study Markov equivalence class sizes for a family of random graphs generated by an affine preferential attachment mechanism.
-
-### 方法
-未在摘要中明确给出。
-
-### 实验/数据
-未在摘要中明确给出。
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-For preferential attachment, we establish a phase transition in the asymptotic order of the expected Markov equivalence class size.
-
-### 12. Mass thresholds and near-circular stability windows for elliptic Maxwell rings
-
-- 作者：Xijun Hu, Li Wu｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04226v1
+- 作者：Jiahui Fan, Matthias Nießner｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06237v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-For a planar elliptic Maxwell ring of $n$ equal particles and central mass $m$ (in units of one ring particle), we prove that for every $n\ge 8$ and eccentricity $0<e<1$, the terminal spatial mode $\lfloor n/2\rfloor$ sets the lower endpoint $b_n(e)$ of the large-mass stability interval. In the large-ring limit, however, the circular Maxwell threshold and the iterated elliptic limit $\lim_{e\downarrow 0}\lim_{n\to\infty}n^3/b_n(e)$ strictly disagree.
+Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports.
 
 ### 方法
-未在摘要中明确给出。
+Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. We propose QAPT, a question-aware PT pipeline that allocates samples with emphasis on the regions and path components that are most relevant to the question.
 
 ### 实验/数据
-未在摘要中明确给出。
+In evaluations on our controlled synthetic VQA dataset, QAPT achieves higher VLM accuracy than rendering and VLM acceleration baselines, using only 0.8 samples per pixel per frame on average.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We also prove subthreshold instability for $0.98/n\le e<1$ and every $n\ge 8$, and exhibit an octagonal stability window whose scaled height $8e$ exceeds $L$.
+success rates and $\sim$1.6-2.8$\times$ end-to-end speedup, compared to other rendering baselines in two agentic scenarios.
 
-### 13. Non-Gaussian 1/f Noise as a Probe of Correlated Skyrmion Dynamics in Magnetic Heterostructure
+### 9. Rescaling shapes the geometry and dynamics of learning in ReLU networks
 
-- 作者：Preet Kamal, Saroj Kumar Mishra, Sudeshna Samanta, Jyoti Ranjan Mohanty, Debangsu Roy｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**4.37**
-- 链接：https://arxiv.org/abs/2612.04201v1
+- 作者：Pierrick Leroy, Marco Nurisso, Francesco Vaccarino｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**4.37**
+- 链接：https://arxiv.org/abs/2612.06200v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Taking advantage of the anomalous Hall effect, we use low-frequency resistance fluctuations of the Hall voltage to study magnetisation dynamics at room temperature in Ta/Pt/[Pt/Co/Fe/Ir]$_5$/Pt multilayer hosting magnetic skyrmions. The noise power spectral density follows a $1/f^α$ dependence with $α\approx 1.7$ at all fields, so its spectral shape is insensitive to the magnetic texture.
+The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$.
 
 ### 方法
 未在摘要中明确给出。
 
 ### 实验/数据
-The noise power spectral density follows a $1/f^α$ dependence with $α\approx 1.7$ at all fields, so its spectral shape is insensitive to the magnetic texture.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-These results indicate correlated magnetization dynamics in the skyrmion phase and establish the second spectrum of the Hall noise as a sensitive electrical probe of skyrmion dynamics.
+Among all invariant sets, the balanced $\mathcal{H}(0)$ is singled out as the most identifiable one and as the categorical quotient of the parameter space by the rescaling action.
 
-### 14. AnyH: One Action-Chunking Policy for Any Execution Horizon
+### 10. Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory
 
-- 作者：Guian Fang, Hai Ci, Mike Zheng Shou｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04360v1
+- 作者：Gerald V. Dunne, Mustafa Türe, Mithat Ünsal｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06313v1
 
 ### 背景/问题
-Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves.
+We show that for a multiwell quantum potential with $N$ different harmonic vacua, all nonperturbative effects can be decoded from perturbation theory by a simple and constructive algebraic procedure. Pairing $\hbar$ with the energy and the moduli parameters associated with the locations of the vacua gives $N-1$ quantum Riemann bilinear identities.
 
 ### 方法
-Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range $[2, H_{\max}]$, including off-menu lengths never seen during training. Evaluated across three policy backbones (A2A, Consistency Policy, and $π_{0.5}$) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests.
+未在摘要中明确给出。
 
 ### 实验/数据
-Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. Evaluated across three policy backbones (A2A, Consistency Policy, and $π_{0.5}$) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests.
+This fact enables an algebraic algorithm to generate all nonperturbative data.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Its single-pass generator runs 11-12x faster than ten-step flow sampling, eliminates zero-success regimes across varying conveyor speeds and latencies, and completes 59 of 60 physical trials under injected inference delays.
+This fact enables an algebraic algorithm to generate all nonperturbative data.
 
-### 15. The class number of $\mathbb{Q}(ζ_{512})^+$
+### 11. Quantum Geometric Bounds in Topological Matter from Calibrated Geometry
 
-- 作者：Jon Grantham, Michael J. Smith｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04342v1
+- 作者：Giandomenico Palumbo｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06307v1
 
 ### 背景/问题
-We prove unconditionally that the field $\mathbb{Q}(ζ_{512})^+$ has class number $1$. We do this by introducing a new technique to compute the class number of totally real fields.
+Quantum geometric bounds constrain the quantum metric of Bloch bands through their topology and are well established for Chern and Euler bands in two dimensions, but they remain much less understood in three and higher dimensions. In this work, we show that calibrated geometry provides a natural framework for these bounds.
 
 ### 方法
-未在摘要中明确给出。
+In this work, we show that calibrated geometry provides a natural framework for these bounds. In three-dimensional chiral systems, we find that the Dixmier--Douady invariant bounds the quantum volume and that, in the minimal three-band model, the occupied projectors form a Berger sphere whose volume form is proportional to the tensor Berry curvature of the associated bundle gerbe. Our results establish calibrated geometry as a general tool for identifying quantum geometric bounds in topological matter.
 
 ### 实验/数据
-We prove unconditionally that the field $\mathbb{Q}(ζ_{512})^+$ has class number $1$. We do this by introducing a new technique to compute the class number of totally real fields.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We use a result of Fukuda and Komatsu to exclude all primes less than this bound from dividing the class number.
+Our results establish calibrated geometry as a general tool for identifying quantum geometric bounds in topological matter.
 
-### 16. Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes
+### 12. Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
 
-- 作者：Peng Yang, Masataka Matsumoto, Xian-Hui Ge, Kilar Zhang｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04341v1
+- 作者：Ryo Sakai, Yu Yamashiro｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06305v1
 
 ### 背景/问题
-The two corotating vector dipole fundamentals of a massive Proca field on a Kerr black hole exchange their lifetime ordering infinitely often as extremality is approached for $Mμ=0.1$ and $0.2$, first near $a/M=0.996$. Building upon our prior studies of the extended Heun equations, we derive a Seiberg--Witten connection formula for all three polarizations.
+We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator.
 
 ### 方法
-The two corotating vector dipole fundamentals of a massive Proca field on a Kerr black hole exchange their lifetime ordering infinitely often as extremality is approached for $Mμ=0.1$ and $0.2$, first near $a/M=0.996$.
+We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction.
 
 ### 实验/数据
-The two corotating vector dipole fundamentals of a massive Proca field on a Kerr black hole exchange their lifetime ordering infinitely often as extremality is approached for $Mμ=0.1$ and $0.2$, first near $a/M=0.996$.
+With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction.
 
 ### 结果
-未在摘要中明确给出。
+On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Combining its two fusion channels, the same formula gives the superradiant bound states.
+At 16 qubits, the multi-circuit model again wins every comparison with the single-circuit models and recovers the coherent errors of the $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and idle relaxation.
 
-### 17. Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
+### 13. A tensor is all you need: resolving quantum field theory to four loops and beyond
 
-- 作者：Yang Yi, Heqing Yang, Haojun Xu, Linjiang Huang, Si Liu｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04330v1
+- 作者：S Abel, M Spannowsky, S Williams｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06299v1
 
 ### 背景/问题
-Robot manipulation requires reasoning about the geometry and articulation of a scene, yet the spatial assumptions behind candidate motions are often implicit. We present StageCraft, a training-free agentic framework that makes these assumptions inspectable by rehearsing motions before robot execution.
+We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order.
 
 ### 方法
-We present StageCraft, a training-free agentic framework that makes these assumptions inspectable by rehearsing motions before robot execution. Rehearsal and execution evidence guides the retention and refinement of reusable scene assets, articulated models, and skills for recurring tasks.
+We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime.
 
 ### 实验/数据
-未在摘要中明确给出。
+We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order.
 
 ### 结果
-未在摘要中明确给出。
+At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Code is available at https://github.com/yy-yi/StageCraft
+At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.
 
-### 18. A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET
+### 14. Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
 
-- 作者：Satyam Tiwari, Sushil Sharma, Ermias Yitayew Beyene, Neha Chug, Eryk Czerwiński, Catalina Curceanu, Manish Das, Kavya Valsan Eliyan 等｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04326v1
+- 作者：Saman Motamed, Minghao Chen, Luc Van Gool, Iro Laina｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06293v1
 
 ### 背景/问题
-Quantitative positron emission tomography (PET) requires attenuation correction, which in clinical practice relies on a computed tomography (CT) scan that adds radiation dose and must be converted to 511 keV. In plastic scintillators, Compton scattering is the dominant interaction at 511 keV, and inter-detector scatter events (DS-Coincidences), conventionally suppressed as noise, make up an estimated 50% of the detected prompt coincidences in the Modular Jagiellonian PET scanner.
+Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out.
 
 ### 方法
-We propose to use them as a transmission-like source. A simplified (2D) Monte Carlo model of a plastic scintillator ring was benchmarked against a full-physics simulation and used to simulate 100 million annihilations for each of four activity distributions in a phantom with four inserts in air (attenuation coefficients 0.6 to 1.2 times that of water). The mean line integrals of the model agreed with the full simulation within 1%.
+Is that enough for a video language model (VLM), and if not, what else does it need to see? Building on these findings, we propose HaloTok, a token pruning method that uses a small trained head to predict object locations, keeps those tokens with their halo, and drops all other patches before the vision encoder. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.
 
 ### 实验/数据
-A simplified (2D) Monte Carlo model of a plastic scintillator ring was benchmarked against a full-physics simulation and used to simulate 100 million annihilations for each of four activity distributions in a phantom with four inserts in air (attenuation coefficients 0.6 to 1.2 times that of water). The mean line integrals of the model agreed with the full simulation within 1%.
-
-### 结果
 未在摘要中明确给出。
 
+### 结果
+We train two state-of-the-art VLMs, Qwen3-VL-8B and InternVL3.5-8B, on the training splits of both benchmarks with a single recipe, varying only which visual tokens they see. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Attenuation map estimation from detector-scattered coincidences is therefore feasible under idealized conditions; three-dimensional geometry, object scatter and source-dependent illumination (photon flux) must be addressed before clinical testing.
+Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.
 
-### 19. Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching
+### 15. Universality of Entanglement Purification
 
-- 作者：Guangyuan Dong, Xuanbo Su, Yufei Luo, Haodong Jing, Jiaye Lin, Yuchao Hou, Rongchao Zhang, Jiaxin Liu 等｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04324v1
+- 作者：Allen Zang, Xinan Chen, Eric Chitambar, Martin Suchara, Tian Zhong｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06288v1
 
 ### 背景/问题
-Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse.
+Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing.
 
 ### 方法
 未在摘要中明确给出。
@@ -409,121 +321,121 @@ Image-text matching compares two representations tacitly assumed to describe the
 未在摘要中明确给出。
 
 ### 结果
-CLoSS improves rSum by 6.2/6.1/8.7 on Flickr30K/MSCOCO-1K/MSCOCO-5K over a re-trained matched D2S-VSE baseline, consistent across all five seeds, adds 3.7 points on SugarCrepe, and by design leaves balanced pairs untouched.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-CLoSS improves rSum by 6.2/6.1/8.7 on Flickr30K/MSCOCO-1K/MSCOCO-5K over a re-trained matched D2S-VSE baseline, consistent across all five seeds, adds 3.7 points on SugarCrepe, and by design leaves balanced pairs untouched.
+In contrast, for arbitrary pure target state and $n\ge 2,k\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.
 
-### 20. Output-sensitive Algorithms for Pareto sum
+### 16. Local ground-state stability under distant perturbations and weak errors in long-range quantum systems
 
-- 作者：Geri Gokaj, Luzie Marianczuk, Carina Truschel｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04317v1
+- 作者：Ángela Capel, Tim Möbus, Kai Schmidt-Brauns｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06286v1
 
 ### 背景/问题
-The Pareto sum of two sets $A, B \subseteq \mathbb{R}^d$ is the Pareto front of their Minkowski sum $A+B$. It arises frequently when multi-criteria optimization algorithms combine partial solutions and is a major bottleneck in route planning.
+We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control.
 
 ### 方法
-Recent work has led to a thorough understanding of the two-dimensional case, but beyond it many algorithmic and engineering approaches remain unexplored. We implement our algorithms alongside the state of the art and compare them in an extensive experimental study with up to six competing approaches.
+未在摘要中明确给出。
 
 ### 实验/数据
-On the engineering side, we show on real-world data that output-sensitivity matters in practice. We implement our algorithms alongside the state of the art and compare them in an extensive experimental study with up to six competing approaches. Sort \& Skip consistently outperforms the state of the art on both synthetic and real-world data while guaranteeing output-sensitive space.
+未在摘要中明确给出。
 
 ### 结果
-Sort \& Skip consistently outperforms the state of the art on both synthetic and real-world data while guaranteeing output-sensitive space.
+If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-For small outputs, the other two algorithms turn their output-sensitive running time into speedups of orders of magnitude.
+Applications include polarized long-range ferromagnets and entangled cluster ground states.
 
-### 21. Sparse grids corrected by digital nets: optimal explicit sampling recovery of functions with bounded mixed derivative in $L_p$
+### 17. HeSIV: Heterogeneous System Identification from Videos
 
-- 作者：Bernd Käßemodel, Sebastian Neumayer, Tino Ullrich｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04302v1
+- 作者：Zhewen Zheng, Yuner Zhang, Chujun Tang, Koichiro Niinuma, Laszlo A. Jeni, Yizhou Zhao｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06279v1
 
 ### 背景/问题
-We study the optimal recovery of functions from the Sobolev spaces $\mathbf W^r_p$ with bounded mixed derivative from finitely many function values, with the error measured in $L_p$, $1<p<\infty$. In $d$ variables every linear algorithm that only uses the $m$ nodes of a sparse grid loses a factor $(\log m)^{(d-1)/2}$ compared with the linear widths, which bound all linear sampling algorithms from below.
+Visual system identification fits a physical model to motion observed in video, but real scenes contain spatially varying materials, while learned constitutive models are fitted with one set of weights or one code per scene or object. HeSIV instead fits one code per particle under one frozen pretrained constitutive model, through a differentiable Material Point Method, from a start screened among 32 pretrained codes, without assigning a material family to any region.
 
 ### 方法
-未在摘要中明确给出。
+Visual system identification fits a physical model to motion observed in video, but real scenes contain spatially varying materials, while learned constitutive models are fitted with one set of weights or one code per scene or object. HeSIV instead fits one code per particle under one frozen pretrained constitutive model, through a differentiable Material Point Method, from a start screened among 32 pretrained codes, without assigning a material family to any region. One frozen model and one fitting recipe fit all 14, across five material families, to an observed Chamfer distance of 0.073-0.280 x 10^3 mm^2, below an adapted OmniPhysGS on all 14.
 
 ### 实验/数据
-未在摘要中明确给出。
+Without any family label, the fitted fields are below MOSIV, which is given each object's family, in observed and future error on seven of the fourteen trajectories, and the per-particle fit has a lower future error than both one-code fields, the screened start and a shared fit, on 13 of 14.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-For $p\ne2$ the optimal order was, to our knowledge, not known before.
+On PAC-NeRF, without its family annotation, HeSIV has the lowest mean Chamfer distance.
 
-### 22. BinML: Detectability-Conditioned Anomaly Triage for Synthetic Roman-like Partial Light Curves
+### 18. Regularity of intermediate ideals between powers of edge ideals
 
-- 作者：Kunal Bhatia｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04300v1
+- 作者：L. A. Dupont García, J. Martínez-Bernal｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06271v1
 
 ### 背景/问题
-Roman's Galactic Bulge Time-Domain Survey will yield more microlensing light curves than anyone can inspect, and their anomalies must be found while the events are in progress. We present BinML, a compact network that classifies partial Roman-like light curves in three bands into six classes, including one for detectable binary-lens anomalies.
+Minh and Vu conjectured that adjoining minimal generators of the symbolic power $I^{(q)}$ to the power $I^q$ of an edge ideal $I$ does not change the Castelnuovo--Mumford regularity. We disprove this conjecture: the regularity can increase by an unbounded amount, even on a fixed graph with six vertices, the fewest possible.
 
 ### 方法
-We present BinML, a compact network that classifies partial Roman-like light curves in three bands into six classes, including one for detectable binary-lens anomalies. On RMDC26, an independent simulation of the survey, the released model fails, mostly because our training seasons lack the survey's F146 observing pauses: per simulated event it flags 35.6% of single lenses.
-
-### 实验/数据
-On RMDC26, an independent simulation of the survey, the released model fails, mostly because our training seasons lack the survey's F146 observing pauses: per simulated event it flags 35.6% of single lenses.
-
-### 结果
 未在摘要中明确给出。
 
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+We disprove this conjecture: the regularity can increase by an unbounded amount, even on a fixed graph with six vertices, the fewest possible.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Code, weights and artifacts are public.
+In contrast, we prove rigidity for disjoint unions of cliques.
 
-### 23. Cadence: Regulating the Speculation Externality in LLM Serving
+### 19. Automatic Data Parallel Rendering using ANARI Auto-Splitting
 
-- 作者：Swapnil Gandhi, Christos Kozyrakis｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04294v1
+- 作者：Stefan Zellmann, Serkan Demirci, Milan Jaros, Andrea Paris, Jefferson Amstutz, Alper Sahistan, Ugur Güdükbay, Valerio Pascucci 等｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06267v1
 
 ### 背景/问题
-Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid.
+One of the dominant challenges in sci-vis rendering is the size of data, in particular so when rendering is supposed to be done on GPUs. The typical approach to bypass the memory limit of a single GPU is to perform data-parallel rendering--typically via MPI--but doing this comes with non-trivial requirements for both the apps and their users.
 
 ### 方法
-Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass.
+The typical approach to bypass the memory limit of a single GPU is to perform data-parallel rendering--typically via MPI--but doing this comes with non-trivial requirements for both the apps and their users. In this paper, we propose an approach that--by exploiting several useful properties of the ANARI API--allows an ANARI back-end to perform transparent data parallel multi-GPU rendering where all data partitioning and data-parallel rendering happen on the back end, but in a fully automatic way; i.e., without the app having to do anything to make this happen.
 
 ### 实验/数据
-Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest.
+One of the dominant challenges in sci-vis rendering is the size of data, in particular so when rendering is supposed to be done on GPUs. The typical approach to bypass the memory limit of a single GPU is to perform data-parallel rendering--typically via MPI--but doing this comes with non-trivial requirements for both the apps and their users. In this paper, we propose an approach that--by exploiting several useful properties of the ANARI API--allows an ANARI back-end to perform transparent data parallel multi-GPU rendering where all data partitioning and data-parallel rendering happen on the back end, but in a fully automatic way; i.e., without the app having to do anything to make this happen.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.
+This allows an app the get all the benefits of GPU rendering while still being able to pretend it was just talking to a single--but much larger--GPU.
 
-### 24. Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning
+### 20. Lexicographic amplification for directed hypergraphs
 
-- 作者：Milton Alejandro Cuervo Ramirez, Oswald David Gutierrez Cortina, Diego Alejandro Rendon Suaza, Maria Bernarda Salazar Sanchez｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04292v1
+- 作者：Sepehr Hajebi｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06264v1
 
 ### 背景/问题
-The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR), and a cost-weighted decision tree on the IEEE-CIS Fraud Detection dataset.
+An $r$-digraph consists of finitely many vertices and arcs, where each arc is an ordered $r$-tuple of pairwise distinct vertices. We prove an amplification theorem for $r$-digraphs, asserting (roughly) that for every integer $r\geq 3$, there are arbitrarily large $r$-digraphs with subpolynomial independence number that agree with lexicographic powers of a single arc on every small subdigraph (whereas each such power as a whole has polynomial-size independent sets -- hence the "amplification").
 
 ### 方法
 未在摘要中明确给出。
 
 ### 实验/数据
-This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR), and a cost-weighted decision tree on the IEEE-CIS Fraud Detection dataset. The experiment used 432 features and selected LightGBM from eight configurations by means of two internal temporal training windows. Its Platt calibrator was fitted on early validation data, and the policies were subsequently evaluated, without refitting, on 84,233 later transactions containing 2,960 frauds.
+未在摘要中明确给出。
 
 ### 结果
-This economic improvement is explained by the balance between avoided losses and additional reviews, although the probabilistic quality of Platt calibration did not retain on the test set the improvement observed during validation.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The findings support an amount-dependent decision rule under the adopted cost matrix, while their scope remains conditioned by the assumption of ideal intervention, the hypothetical administrative costs, and the historical consultation of aggregated labels from the final period.
+This innocent-looking theorem, applied as a black box, resolves a number of open problems concerning polynomial growth of variants of Ramsey numbers; namely, it yields: (1) A proof of a conjecture due to Conlon, Fox, Gunby, He, Mubayi, Suk, Verstraëte, and Yu that characterizes, for each $r\geq 3$, the $r$-uniform hypergraphs $H$ for which the off-diagonal Ramsey number $R(H,n)$ is polynomial in $n$, and in fact a proof of a stronger conjecture due to He and Nie that characterizes polynomial growth of hypergraph Erdős-Rogers functions for all uniformities $r\geq 3$; (2) A disproof of the multicolor Erdős-Hajnal conjecture for every number of colors at least three, along with a characterization of all true instances for every number of colors at least four; and (3) A disproof of the directed Erdős-Hajnal conjecture due to Harutyunyan, McDiarmid, and Puig i Surroca (already for the cyclic triangle), and of a stronger conjecture due to Harutyunyan, Le, Newman, and Thomassé, that the dichromatic number of digraphs with no cyclic triangle is polynomially bounded by their independence number.
 
-### 25. Discrete Symmetry Resolved Spectral Universality at Large Spin
+### 21. PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers
 
-- 作者：Indranil Dey｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04290v1
+- 作者：Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis, Sadhana Kumaravel, Danish Contractor｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06258v1
 
 ### 背景/问题
-We study the large spin spectrum of bosonic unitary 2d CFTs at fixed $c>1$ with a discrete spectrum, a unique normalizable vacuum and faithful discrete finite global symmetries, assuming strictly positive non-vacuum twist gaps in all defect sectors, including the untwisted sector. For invertible non-anomalous, anomalous, and non-invertible symmetries, we show that the spectral density of spin-$J$ Virasoro primaries in each symmetry-resolved sector exhibits a universal Cardy-like asymptotic behaviour at large spin scaling as $\frac{1}{\sqrt{2J}}\exp\left(4π\sqrt{\frac{(c-1)J}{24}}\right)$ with a sector and central charge dependent prefactor, while smeared against a half-twist window $[h_*-λ,h_*+λ]$ that lies at or above $(c-1)/24$.
+Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g.
 
 ### 方法
-未在摘要中明确给出。
+Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -532,15 +444,15 @@ We study the large spin spectrum of bosonic unitary 2d CFTs at fixed $c>1$ with 
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The twist gaps in all symmetry-resolved and defect sectors for the three types of symmetries considered are proved to be bounded above by $(c-1)/12$.
+We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.
 
-### 26. Extrema of Linear Functions on Orthogonal Groups
+### 22. Pointed Hopf algebras over non-abelian groups with decomposable braidings, II
 
-- 作者：Dan Comănescu｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04285v1
+- 作者：Iván Angiono, Omar Steven Gutiérrez｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06253v1
 
 ### 背景/问题
-We study the local and global extrema of linear functions $f^M(R)=\operatorname{tr}(MR)$ on the orthogonal group $O(n)$. Using the Hessian of the restricted function, we characterize local minimizers and maximizers through the eigenvalues of the symmetric matrix $MR$ and show that every local extremizer is global on its connected component.
+We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras.
 
 ### 方法
 未在摘要中明确给出。
@@ -549,21 +461,21 @@ We study the local and global extrema of linear functions $f^M(R)=\operatorname{
 未在摘要中明确给出。
 
 ### 结果
-未在摘要中明确给出。
+Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The results are illustrated for the trace function and for linear functions generated by rank-one matrices.
+Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.
 
-### 27. Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula
+### 23. GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval
 
-- 作者：Francesco Camilli, Pierluigi Contucci, Federica Gerace, Emanuele Mingione｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04281v1
+- 作者：Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani, S. Alireza Seyyed Mousavi, Hung Cao, Amir M. Rahmani, Terence D. Sanger｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06225v1
 
 ### 背景/问题
-We derive variational upper bounds on the free entropy of single-layer neural networks trained on Gaussian inputs, as the number of examples and weights grow in fixed proportion. The bounds cover bounded Lipschitz losses, including nonconvex losses, and hold uniformly over all deterministic weight priors supported on a sphere.
+Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing.
 
 ### 方法
-未在摘要中明确给出。
+Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -572,15 +484,15 @@ We derive variational upper bounds on the free entropy of single-layer neural ne
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-This gives an exact formula for the limiting free energy and yields training and test errors under the stated assumptions on the variational optimizers.
+These findings support global-local embedding alignment for retrieving heard sentences from intracranial activity during naturalistic movie viewing.
 
-### 28. The Mosseri-Sadoc tiles in the golden module: every inflation rule, an inflation matrix without a tiling, and dodecahedra that fill $τ^{-2}$ of space
+### 24. Lattice automorphisms and the weaving of Gaussian Gabor frames: a research announcement
 
-- 作者：Miguel E. Pérez Ibarra, Jaziel Flores Rodríguez｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04278v1
+- 作者：Markus Faulhuber, Costanza Lazzeri｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06218v1
 
 ### 背景/问题
-The four composite tiles of Mosseri and Sadoc tile space with icosahedral symmetry and inflate by the golden ratio $τ$. Their inflation is known as a $4\times4$ matrix, fixed by volume and Dehn invariant, and as a decorated rule in the projection class.
+Bemrose, Casazza, Gröchenig, Lammers, and Lynch asked whether Gabor frames over a common lattice generated by rotated dilated Gaussian windows are always woven. We answer this question negatively and show that the automorphisms of the lattice govern the answer.
 
 ### 方法
 未在摘要中明确给出。
@@ -592,38 +504,38 @@ The four composite tiles of Mosseri and Sadoc tile space with icosahedral symmet
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-It puts a unit dodecahedron in every second-order supertile that can contain one; these dodecahedra are disjoint and occupy exactly the fraction $τ^{-2}$ of space.
+Conversely, if the choice of window is constant along the direction fixed by the automorphisms, then weaves of Gaussian Gabor frames are frames with uniform bounds whenever the density exceeds the number of windows, rational or not.
 
-### 29. Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization
+### 25. Minkowski inequality for surfaces
 
-- 作者：Yangchengyu Zhou, Yuhang Zhou, Lisha Ji, Zhiping Wu, Wenbin Li｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04275v1
+- 作者：Junfang Li, Xiaolong Li｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06212v1
 
 ### 背景/问题
-Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block.
+We prove that every smooth closed embedded surface $Σ\subset\mathbb R^3$, of arbitrary genus and possibly disconnected, satisfies $\bigl(\int_Σ|H|\,dA\bigr)^2-16π|Σ|\ge\bigl(\int_ΣH^-\,dA\bigr)^2$, where $H$ is the mean curvature, computed with each component oriented by the outward normal of the domain it bounds, and $H^-$ is its negative part. In particular $\bigl(\int_Σ|H|\,dA\bigr)^2\ge16π|Σ|$, with equality only for round spheres.
 
 ### 方法
-Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.
+未在摘要中明确给出。
 
 ### 实验/数据
-CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.
+We give an application to Penrose-type inequalities.
 
-### 30. When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization
+### 26. What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement
 
-- 作者：Ayesha Shahzad｜年份：2026｜发布时间：2026-12-02｜来源：arxiv｜相关度分：**2.37**
-- 链接：https://arxiv.org/abs/2612.04270v1
+- 作者：Rafał Wrona｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06206v1
 
 ### 背景/问题
-The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agent tools built on them. We ask: do these structures help find the functions a fix has to edit?
+In Gemma-3-270M we replaced one MLP input of a recipient prompt with that of its donor and measured the change in a pronoun logit margin. A public sparse transcoder predicted that change with relative RMS error 0.101.
 
 ### 方法
-In contrast, embedding the issue text with an off-the-shelf model (EmbeddingGemma-300m) puts a gold file in the top 10 for 96.6% of tasks (keyword search: 83.8%; p = 0.0001), and fusing it with keyword search puts a gold function in the top 10 for 71.8% (keyword search: 54.7%; p < 0.0001).
+We varied the edit size in 29 signal-qualified model-layer-readout cells from five FP32 checkpoints, keeping layer, prompts and downstream computation fixed.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -632,4 +544,84 @@ In contrast, embedding the issue text with an off-the-shelf model (EmbeddingGemm
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The bottleneck for small local agents on these tasks is semantic matching of plain-language issues, not graph navigation.
+With a center from unlabelled task prompts, native neurons won in two of five cells and three differences were unresolved.
+
+### 27. Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations
+
+- 作者：Pantazis Deligiannis, Rahee Ghosh Peshawaria, Gabriela Martinez Sanchez, Galen Hunt｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06202v1
+
+### 背景/问题
+Code migrations recur as platforms, dependencies, and architectural requirements change, and they are costly in legacy code. When each owning team migrates its own code, teams repeat the same reasoning, implementation, and validation, and the migration is complete only when every team finds time for it among its other work.
+
+### 方法
+We present Compose, an agentic system for centralized coordination of code migrations.
+
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+The 4,036 edit occurrences formed 11 edit groups.
+
+### 28. Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem
+
+- 作者：Alper Cakan, Dakshita Khurana, Kabir Tomer｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06198v1
+
+### 背景/问题
+We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in the QROM either only applied to restricted settings where certain honest parties make classical queries, or only applied to schemes with perfect correctness, leaving open the possibility of realizing PKE with (even negligible) correctness errors in the QROM.
+
+### 方法
+We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum.
+
+### 实验/数据
+To prove this impossibility, we establish a stronger version of the Aaronson-Ambainis (AA) simulation conjecture.
+
+### 结果
+We improve the simulator's query bound to $\mathsf{poly}(q,1/\varepsilon,\log(1/δ))$ while preserving the same approximation guarantee. We obtain this improvement by proving the strong query-weight conjecture of Blanc, Docter, Strassle, and Tan (FOCS 2026), who showed that their conjecture implies this bound.
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+We obtain this improvement by proving the strong query-weight conjecture of Blanc, Docter, Strassle, and Tan (FOCS 2026), who showed that their conjecture implies this bound.
+
+### 29. Gaia Data Release 4. Content and Properties
+
+- 作者：Gaia Collaboration, A. G. A. Brown, A. Vallenari, J. Sahlmann, J. H. J. de Bruijne, T. Prusti, F. Arenou, C. Babusiaux 等｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06191v1
+
+### 背景/问题
+We present Gaia DR4, consisting of astrometry, photometry, radial velocities, and astrometric, photometric, and spectroscopic time series data for 2.8 billion sources brighter than G~23. A high-quality curated subset of 2 billion sources is included.
+
+### 方法
+We present Gaia DR4, consisting of astrometry, photometry, radial velocities, and astrometric, photometric, and spectroscopic time series data for 2.8 billion sources brighter than G~23.
+
+### 实验/数据
+We present Gaia DR4, consisting of astrometry, photometry, radial velocities, and astrometric, photometric, and spectroscopic time series data for 2.8 billion sources brighter than G~23. This summary of Gaia DR4 is aimed at orienting the user toward the data products of interest to their science case. The raw data collected by Gaia during the first 66 months of the survey have been processed by the Gaia Data Processing and Analysis Consortium.
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+Gaia DR4 is the nominal mission release and the first to contain all data products originally foreseen, along with new products: astrometry and photometry in selected crowded fields; a deeper analysis of the immediate surroundings of each source; and images of diffuse light around bright stars.
+
+### 30. Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers
+
+- 作者：Thomas C. K. Ng, Robin Chan, Thibeau Wouters, Metha Prathaban, Samson H. W. Leong, Ben Y. O. Xu, Charmaine Wong, Harsh Narola 等｜年份：2026｜发布时间：2026-12-03｜来源：arxiv｜相关度分：**2.37**
+- 链接：https://arxiv.org/abs/2612.06190v1
+
+### 背景/问题
+Next-generation gravitational-wave observatories will detect orders of magnitude more signals than current detectors. At this scale, parameter estimation with existing pipelines would become a bottleneck, as it takes hours to days per event.
+
+### 方法
+We test four of these samplers in Jim on 150 binary-black-hole events from GWTC-4.0, using the full likelihood with the precessing, higher-multipole waveform model IMRPhenomXPHM. We also identify what limits the speedup for GPU-native samplers and how future samplers could overcome it.
+
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+This makes it a promising route to parameter estimation for next-generation observatories.
