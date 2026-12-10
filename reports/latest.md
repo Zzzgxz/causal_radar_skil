@@ -1,4 +1,4 @@
-# CausalRadar 日报 - 2026-12-09
+# CausalRadar 日报 - 2026-12-10
 
 - 新增条目数：**30**
 - 数据源：arXiv / Semantic Scholar /（可选）Google Scholar
@@ -8,276 +8,334 @@
 
 ## 今日新增（按相关度排序）
 
-### 1. A Note on "Equilibrium Identification and Selection in Finite Games": Counterexamples to Completeness and a Corrected Termination Certificate
+### 1. Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
 
-- 作者：Hyunwoo Lee, Robert Hildebrand｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**11.00**
-- 链接：https://arxiv.org/abs/2612.13689v1
+- 作者：Martin Bichler, Philip Hierhager, Kassian Köck, Fabian Pieroth｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**15.50**
+- 链接：https://arxiv.org/abs/2612.15329v1
 
-> 命中：hit_scenario=['pricing']；hit_title=['CATE']；hit_abstract=['pricing']
+> 命中：hit_scenario=['discount', 'pricing']；hit_title=['pricing']；hit_abstract=['CATE', 'pricing']
 
 ### 背景/问题
-Crönert and Minner (2024, Operations Research) propose the exhaustive sample generation method (eSGM), a column-and-row generation algorithm for finite games. They claim that it returns all Nash equilibria upon termination, and their equilibrium selection procedure relies on this claim.
+Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions.
 
 ### 方法
-Crönert and Minner (2024, Operations Research) propose the exhaustive sample generation method (eSGM), a column-and-row generation algorithm for finite games. We identify where the proof fails, replace the candidate subproblem by a pricing problem over beliefs, and prove that the corrected eSGM returns exactly the set of Nash equilibria.
+Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring.
+
+### 实验/数据
+Forced price cuts from identical logged states reveal a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond.
+
+### 结果
+Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer.
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring.
+
+### 2. From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail
+
+- 作者：Sourish Dey｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**11.50**
+- 链接：https://arxiv.org/abs/2612.15411v1
+
+> 命中：hit_scenario=['promotion', 'recommendation']；hit_abstract=['causal inference', 'promotion']
+
+### 背景/问题
+Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as "which lever should I pull, and by how much?" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was.
+
+### 方法
+Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. The framework's checks behave largely as intended, separating a genuine effect from a spurious one only where the evidence supports it.
+
+### 实验/数据
+Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator.
+
+### 结果
+On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator.
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+This applied contribution offers a reproducible template for moving from descriptive dashboards toward responsible conversational decision support.
+
+### 3. Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
+
+- 作者：Max Reischl, Alexander Feurer｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**9.50**
+- 链接：https://arxiv.org/abs/2612.15434v1
+
+> 命中：hit_scenario=['pricing', 'ads']；hit_abstract=['pricing']
+
+### 背景/问题
+Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol.
+
+### 方法
+We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode effect for three of six models. (5) Cost without quality misleads: on one model code mode looked 54% dearer per task but was 101% dearer per solved task, because it solved fewer tasks (46 vs 60 of 62).
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-In a nondegenerate two-player knapsack game with three items, the eSGM, started from their initialization, returns only a pure equilibrium and misses two mixed equilibria, one of which is better for both players.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Since deciding whether a sample contains the supports of all equilibria is coNP-hard, any polynomial-time termination test that never accepts an incomplete sample must, unless P = NP, sample more strategies than necessary on some games.
+We give a checklist for cost measurement and release the gateway, logs and analysis code.
 
-### 2. The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy
+### 4. Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
 
-- 作者：Julia M. Schmidt｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**7.00**
-- 链接：https://arxiv.org/abs/2612.13560v1
+- 作者：Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li, Jingbo Xu, Yuwei Du, Jianjie Fang 等｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**7.00**
+- 链接：https://arxiv.org/abs/2612.15470v1
+
+> 命中：hit_scenario=['ads']；hit_abstract=['CATE']
+
+### 背景/问题
+Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning.
+
+### 方法
+Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow.
+
+### 实验/数据
+Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework.
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.
+
+### 5. A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport
+
+- 作者：Di Hou, Tianyun Tang, Kim-Chuan Toh｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**7.00**
+- 链接：https://arxiv.org/abs/2612.15463v1
 
 > 命中：hit_scenario=['pricing']；hit_abstract=['pricing']
 
 ### 背景/问题
-How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data.
+We propose a Bregman proximal point method with bound identification, called BIPPA, for discrete linearly constrained optimal transport. Its tailored bounded entropy kernel keeps the entries of the transport matrix within their bounds and the slack variables of the inequality side constraints positive through its domain without introducing additional dual variables.
 
 ### 方法
-We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions across all productivity scenarios.
+We propose a Bregman proximal point method with bound identification, called BIPPA, for discrete linearly constrained optimal transport.
 
 ### 实验/数据
-We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. A government required to introduce a carbon tax while market power and the data externality remain uncorrected faces a trade-off: carbon taxation reduces climate damages but further restricts the productive use of AI. Combining carbon pricing with a subsidy correcting the GenAI markup and a payment for household-generated data generates welfare gains equivalent to \$152 billion in annual U.S.
+In our experiments on eleven test problems from four classes, BIPPA achieves substantial computational savings over state-of-the-art solvers on CPU and GPU platforms and solves instances with approximately 268 million variables to a relative KKT residual of $10^{-8}$ in less than two minutes on a single NVIDIA GeForce RTX 3090 GPU.
 
 ### 结果
-At the first best, emissions increase by 6.3-22.9 percent, while the social cost of carbon rises to \$24-\$32 per tonne for domestic damages and \$121-\$137 for global damages.
+In our experiments on eleven test problems from four classes, BIPPA achieves substantial computational savings over state-of-the-art solvers on CPU and GPU platforms and solves instances with approximately 268 million variables to a relative KKT residual of $10^{-8}$ in less than two minutes on a single NVIDIA GeForce RTX 3090 GPU.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-consumption.
+In our experiments on eleven test problems from four classes, BIPPA achieves substantial computational savings over state-of-the-art solvers on CPU and GPU platforms and solves instances with approximately 268 million variables to a relative KKT residual of $10^{-8}$ in less than two minutes on a single NVIDIA GeForce RTX 3090 GPU.
 
-### 3. Do Investment Allocations Add Predictive Information About GDP Share Changes?
+### 6. Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast
 
-- 作者：Stephanie Daniella Hernandez Prado, Ha Nguyen, Elena Yin, Yuning Bao｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.13550v1
+- 作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**5.00**
+- 链接：https://arxiv.org/abs/2612.15464v1
 
-> 命中：hit_scenario=['recommendation']
+> 命中：hit_scenario=['ads']
 
 ### 背景/问题
-This study investigates whether sectoral capital investment allocations provide additional predictive information about changes in Canadian provincial GDP shares. Using 170 province-year observations from 2008 to 2024, we fit multinomial logistic and linear LASSO models for the direction and magnitude of share changes, respectively, and construct a non-cooperative investment game between Alberta and Ontario.
+Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion.
 
 ### 方法
-Using 170 province-year observations from 2008 to 2024, we fit multinomial logistic and linear LASSO models for the direction and magnitude of share changes, respectively, and construct a non-cooperative investment game between Alberta and Ontario. The magnitude model reduces cross-validation mean squared error by 9.41% relative to a GDP-lags-only model. These findings suggest modest predictive value for investment allocations while highlighting the limitations of model-based strategic recommendations.
+We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction.
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-Temporal cross-validation and held-out evaluation show improved predictive losses relative to historical baselines, although directional classification remains weak (40% test accuracy).
+On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-These findings suggest modest predictive value for investment allocations while highlighting the limitations of model-based strategic recommendations.
+On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.
 
-### 4. GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning
+### 7. AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
 
-- 作者：Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi, Kanzhi Wu｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13697v1
+- 作者：Congrong Xu, Siyuan Bian, Jun Gao｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.15487v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships.
+Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program.
 
 ### 方法
-We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods.
+We present AHa-3D, a harness that brings 3D vision into the agentic loop as tools and leaves the judgments to the agent.
 
 ### 实验/数据
-Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. Our code, checkpoints, and data will be publicly available soon.
+未在摘要中明确给出。
 
 ### 结果
-Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone.
+AHa-3D lowers the Chamfer Distance of the best prior method on HARMONY300 by 20% and its photometric loss by half, outperforms all the baselines on two video benchmarks, and builds complete rooms from in-the-wild RGB videos.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our code, checkpoints, and data will be publicly available soon.
+The project page is at https://kevinxu02.github.io/real2sim-indoor-site/aha3d/.
 
-### 5. When Early Offline Evaluation Rejects Better Conversion Models
+### 8. Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation
 
-- 作者：Zhe Dong｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13650v1
+- 作者：Tahereh Hasani｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.15436v1
 
-> 命中：hit_abstract=['e-commerce']
+> 命中：hit_abstract=['causal inference']
 
 ### 背景/问题
-Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions.
+This study examines how women-led small and medium-sized enterprises (SMEs) translate digital investments into inclusive firm performance, focusing on cybersecurity resilience and the moderating roles of institutional support and digital culture. Drawing on dynamic capabilities theory, the study proposes a moderated-mediation framework linking artificial intelligence (AI) adoption and digital social innovation (DSI) to inclusive growth.
 
 ### 方法
-Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. Using only information available at each decision, a rule that declares a winner only when both corrections agree beyond a bias margin chose wrongly in 2.5% of Criteo comparisons with 7-day labels, and only between nearly tied models, against 25.0% for direct comparison.
+Drawing on dynamic capabilities theory, the study proposes a moderated-mediation framework linking artificial intelligence (AI) adoption and digital social innovation (DSI) to inclusive growth. The analysis uses 158 survey responses from owners or co-owners of Canadian women-led SMEs in digitally intensive sectors and reports covariance-based structural equation modeling (CB-SEM) and interaction analyses. However, inconsistent model-fit statistics and incomplete reporting of indirect effects and interaction models constrain interpretation.
 
 ### 实验/数据
-Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bias, but each fails under conditions found in real data, and their residual error matters more as traffic grows.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Delayed feedback thus changes how such models should be evaluated, not just trained.
+The study conceptualizes cybersecurity resilience as a value-enabling organizational capability and provides preliminary empirical insights into the conditions under which digital transformation may support inclusive firm performance.
 
-### 6. Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?
+### 9. Strong photon-magnon coupling with enhanced participation ratio of spiral resonators
 
-- 作者：Guanyu Hu, Xiao Wang｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13615v1
+- 作者：Tarang Singh, Saurabh Kushwaha, Rakesh Kumar Nayak, Biswanath Bhoi, Rajeev Singh｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.15418v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-The 2025 Ballon d'Or was decided by 321 points and the 2026 edition, under identical rules and jury size, by 28. Points tables cannot show whether the jury became divided or split only over the winner.
+Hybrid systems with photon-magnon coupling (PMC) are promising platforms for coherent information processing. While strong PMC has been widely demonstrated, the role of the participation ratio of the resonator elements, in setting the coupling strength is yet to be fully understood in multi-element systems.
 
 ### 方法
-We propose a Bayesian hierarchical generalized Mallows model that represents each ballot as stagewise deviations from an edition-specific consensus, so that agreement is measured by ballot position rather than by nominee and is comparable across editions. Applied to all 200 published ballots, the model shows that agreement over the winner fell by about 20 percentage points, changes at positions three to six were probably below ten points, and journalists backing different winners did not disagree more than expected about the rest of the ballot.
+the share of rf mode field carried by the ESRR, varies non-monotonically, peaking at $N=7$ and decreasing as the ESRR approaches the EDSRR's inner ring. These results identify the participation ratio of the rf field, as a quantitative design metric for the coupling strength of multi-element planar resonators at room temperature.
 
 ### 实验/数据
-未在摘要中明确给出。
+The experiments show an anticrossing for $N>1$, with the coupling strength and cooperativity ($C$) peaking for $N=7$ and falling at $N=9$; strong coupling ($g>κ,γ_m$ (photon and magnon losses)) holds for $N\geq7$. The field at the YIG hardly varies with $N$ (filling factor $η\approx5$-6% for all $N$ except $η\approx2$% for $N=5$), whereas the participation ratio, i.e. the share of rf mode field carried by the ESRR, varies non-monotonically, peaking at $N=7$ and decreasing as the ESRR approaches the EDSRR's inner ring.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The 2026 photo finish reflects a dispute over the top of the ballot, not a divided jury.
+These results identify the participation ratio of the rf field, as a quantitative design metric for the coupling strength of multi-element planar resonators at room temperature.
 
-### 7. EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning
+### 10. Strong edge coloring of bipartite graphs with restricted Ore-degree
 
-- 作者：Dongyue Lu, Guian Fang, Ao Liang, Wei Chow, Lingdong Kong, Camille Simon Chane, Wei Tsang Ooi｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13599v1
-
-> 命中：hit_abstract=['CATE']
+- 作者：Eshal Adnan, Runze Wang｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15484v1
 
 ### 背景/问题
-Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade.
+In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge.
 
 ### 方法
-Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs.
+未在摘要中明确给出。
 
 ### 实验/数据
-Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames.
+未在摘要中明确给出。
 
 ### 结果
-Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.
+We also prove the conjecture for all $S_{1,1,3}$-free bipartite graphs and show that the bound is sharp.
 
-### 8. A Covariance Matrix Approach to the CONUS+ Run 2 CE$ν$NS Data: Standard Model Tests and New Physics Constraints
+### 11. How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems
 
-- 作者：M. Alpízar-Venegas, Alexis Aguilar-Arevalo｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13585v1
-
-> 命中：hit_abstract=['CATE']
+- 作者：Debopriyo Ghosh, Devvrat Tiwari, Subhashish Banerjee｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15480v1
 
 ### 背景/问题
-Phenomenological analyses of the CONUS+ run~2 measurement of coherent elastic neutrino-nucleus scattering (CE$ν$NS) are presented, using a Gaussian likelihood with a covariance matrix that includes statistical, normalization, quenching, energy calibration, and correlated background-shape uncertainties. With a reactor-on exposure four times larger than that of run~1 and reduced systematic uncertainties, the run~2 data yield more precise determinations and more stringent constraints for all the scenarios considered.
+Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS).
 
 ### 方法
-The results obtained here are derived under the assumption of the Lindhard model as a working phenomenological description of the quenching effect in germanium.
+In all models the heat current into a qubit is half its frequency times its spin current, unless a drive stores energy.
 
 ### 实验/数据
-With a reactor-on exposure four times larger than that of run~1 and reduced systematic uncertainties, the run~2 data yield more precise determinations and more stringent constraints for all the scenarios considered. The constraints on active-to-sterile oscillations also improve with respect to run 1, but remain not competitive with those of dedicated oscillation experiments.
+Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records.
 
 ### 结果
-For light mediators, the CE$ν$NS limits improve over the full mass range, and including E$ν$ES strengthens the vector mediator limits by more than an order of magnitude at low masses. The constraints on active-to-sterile oscillations also improve with respect to run 1, but remain not competitive with those of dedicated oscillation experiments.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The results obtained here are derived under the assumption of the Lindhard model as a working phenomenological description of the quenching effect in germanium.
+For a spin-boson bath with memory, heat and spin currents stay proportional, but a negative decay rate prevents a standard photocurrent.
 
-### 9. The View-Obstruction Problem for Spheres in Dimensions Eight Through Sixteen
+### 12. Comparison of Lazard ring and diagonal of algebraic cobordism
 
-- 作者：Vineet Kahlon｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13569v1
-
-> 命中：hit_abstract=['CATE']
+- 作者：Xuyang Chen, Honghui Ding｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15456v1
 
 ### 背景/问题
-Place closed Euclidean balls of radius $r$ at every point of the shifted lattice $c + \mathbb{Z}^n$, where $c = (1/2, \dots, 1/2)$. The view-obstruction problem for spheres asks for the least $r$ such that every ray from the origin into the open positive orthant meets a ball; equivalently, it asks for $Δ_n = \sup_{v \in \mathbb{Z}_{>0}^n} \min_{t \in \mathbb{R}} \sum_{i=1}^n \|t v_i - 1/2\|^2$, where $\|x\|$ is the distance from $x$ to the nearest integer.
+Assuming the projective resolution of singularities and of pairs announced in December 2026, we prove the Claborn--Fossum vanishing $$ \operatorname{CH}^j(\operatorname{Spec} R)=0\qquad(j>0) $$ for excellent regular local rings $R$ with $F$-finite residue fields at all points of positive characteristic, including regular local rings essentially of finite type over $\mathbb{Z}$. We also prove Voevodsky's conjecture that for every regular local ring $R$ the canonical map from the Lazard ring to the geometric diagonal of algebraic cobordism is an isomorphism $$ L_*\xrightarrow{\ \sim\ }\bigoplus_{n\in\mathbb{Z}}π_{2n,n}(\mathrm{MGL}_R).
 
 ### 方法
-Starting from the author's earlier determination of $Δ_6$ and $Δ_7$, we combine Tan and Zhang's primal Korkine-Zolotarev (KZ) projected-lattice framework with Allikvere's modular prime-divisibility and binary-lifting sieve to determine $Δ_n$ and prove uniqueness of the primitive attaining direction (up to coordinate permutation, with an explicit isolation gap of $10^{-6}$) for all nine dimensions $n = 8, \dots, 16$.
-
-### 实验/数据
 未在摘要中明确给出。
 
+### 实验/数据
+Assuming the projective resolution of singularities and of pairs announced in December 2026, we prove the Claborn--Fossum vanishing $$ \operatorname{CH}^j(\operatorname{Spec} R)=0\qquad(j>0) $$ for excellent regular local rings $R$ with $F$-finite residue fields at all points of positive characteristic, including regular local rings essentially of finite type over $\mathbb{Z}$.
+
 ### 结果
-Starting from the author's earlier determination of $Δ_6$ and $Δ_7$, we combine Tan and Zhang's primal Korkine-Zolotarev (KZ) projected-lattice framework with Allikvere's modular prime-divisibility and binary-lifting sieve to determine $Δ_n$ and prove uniqueness of the primitive attaining direction (up to coordinate permutation, with an explicit isolation gap of $10^{-6}$) for all nine dimensions $n = 8, \dots, 16$.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The method avoids enumerating vectors of bounded norm: exact rational Farkas certificates bound the covolume of every rational subspace of dimension at most three that could exceed the threshold, and a modular sieve over primes in exact integer arithmetic then excludes all such subspaces of dimension two and three and pins down the one-dimensional maximizer.
+$$
 
-### 10. A Streaming Architecture for Quantum Error Syndrome Compression at 4 Kelvin
+### 13. Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation
 
-- 作者：Panagiotis Papanikolaou, Ryan Hou, Jennifer Volk, George Tzimpragos｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.13536v1
-
-> 命中：hit_abstract=['CATE']
+- 作者：Ali Martin Zynda, Fernando C. Lombardo, Paula I. Villar｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15454v1
 
 ### 背景/问题
-Scaling quantum computers with more qubits increases the data volume transferred through cables between the millikelvin (mK) and room-temperature (300 K) domains. Advances in cryogenic qubit control aim to nearly eliminate 300 K-to-mK (downstream) communication, leaving mK-to-300 K (upstream) communication as a bandwidth bottleneck (periodic qubit measurement and data transfer for decoding are still needed).
+The geometric phase of an open quantum system is usually fragile, since the environment tends to make it drift away from its unitary value. In the Jaynes-Cummings model, however, it has been observed that this does not happen when the atom and the cavity are on resonance, and the structural reason for it has remained unclear.
 
 ### 方法
-We propose IcePack, a streaming superconducting architecture for lossless quantum error syndrome compression.
+In the Jaynes-Cummings model, however, it has been observed that this does not happen when the atom and the cavity are on resonance, and the structural reason for it has remained unclear.
 
 ### 实验/数据
-Scaling quantum computers with more qubits increases the data volume transferred through cables between the millikelvin (mK) and room-temperature (300 K) domains. Advances in cryogenic qubit control aim to nearly eliminate 300 K-to-mK (downstream) communication, leaving mK-to-300 K (upstream) communication as a bandwidth bottleneck (periodic qubit measurement and data transfer for decoding are still needed). Our results demonstrate a 300x reduction in upstream data volume over digital readout without compression and 2.4-4x over emerging compression techniques.
+In this work we look for that reason in a more general setting, with many identical emitters coupled to a cavity with a Kerr nonlinearity and interacting with each other through Ising and dipole-dipole terms. We confirm this with full master-equation simulations and work out the case of two emitters in detail, where it also becomes clear that the protection is lost for initial states outside the family.
 
 ### 结果
-Scaling quantum computers with more qubits increases the data volume transferred through cables between the millikelvin (mK) and room-temperature (300 K) domains. This contributes to a Pareto improvement, cutting per-qubit upstream thermal load by 11x and latency by 10x, all while being compatible with existing decoders and available superconductor electronics processes.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Prototypes of the key system components were fabricated and experimentally validated.
+We confirm this with full master-equation simulations and work out the case of two emitters in detail, where it also becomes clear that the protection is lost for initial states outside the family.
 
-### 11. Dynamic Edge Orientation in Iterated Logarithmic Time
+### 14. VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling
 
-- 作者：Gabriel Marques Domingues, David Erman, Minh Hang Nguyen, Shay Solomon｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13679v1
+- 作者：Youngsun Kong, Yongbin Lee, I-Ping Chen, Ki H. Chon｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15453v1
 
 ### 背景/问题
-We study dynamic edge orientation in a graph on $n$ vertices that starts empty and undergoes a sequence of edge insertions and deletions while its arboricity stays at most $α$. The goal is to keep the out-degree of all vertices bounded while minimizing the update time.
+Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs.
 
 ### 方法
-Since the 1999 work of Brodal and Fagerberg, two longstanding questions have been whether out-degree $O(α)$ can be maintained in $o(\log n)$ amortized update time even for constant arboricity, ideally in $O(1)$ time, and how closely worst-case guarantees can approach the amortized bounds. As our main result, building on the approach of Hiken and Wein, we show that for every integer $k\ge 1$, the Brodal-Fagerberg algorithm maintains out-degrees $C_kα$ and $C_kα\log^{(k+1)}n$ in amortized update times $C_k\log^{(k+1)}n$ and $C_k$, respectively, where $\log^{(k)}$ denotes the $k$-fold iterated logarithm and $C_k=2^{2^{O(k)}}$.
+We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. The nonlinear third-order model achieved significantly higher median driver F1 (0.68) than the linear first-order model and all benchmarks (up to 0.49). Nonlinear second- and third-order models showed favorable driver sparsity compared with the linear first-order model and most benchmarks.
 
 ### 实验/数据
-未在摘要中明确给出。
+We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. We compared VoltEDA with seven benchmarks using synthetic recordings, experimental heat-pain data (87 participants), and clinical dental-pain data (103 participants). In clean simulations, VoltEDA achieved significantly lower phasic errors than all benchmarks and lower tonic errors than most.
 
 ### 结果
-In a recent breakthrough, Hiken and Wein showed that an out-degree of $O(α)$ can be maintained with $O(α\log\log n)$ amortized update time, which is an exponential improvement in the dependence on $n$ over the longstanding time barrier.
+In clean simulations, VoltEDA achieved significantly lower phasic errors than all benchmarks and lower tonic errors than most. The nonlinear third-order model achieved significantly higher median driver F1 (0.68) than the linear first-order model and all benchmarks (up to 0.49). Across pain datasets, VoltEDA captured significantly greater increases in phasic activity relative to prestimulus baseline than several benchmarks, particularly during stronger stimulation, suggesting improved isolation of stimulus-evoked responses.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We also show that the 2017 algorithm of Berglin and Brodal maintains out-degrees $O(C_kα+\log n)$ and $O(C_kα\log^{(k+1)}n\log n)$ in worst-case update times $O(\min\{C_kα,\log n\} +C_k\log^{(k+1)}n)$ and $O(C_k)$, respectively.
+These findings suggest nonlinear modeling improves EDA decomposition, supporting affective state assessment and physiological monitoring.
 
-### 12. One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil
+### 15. Unconditional quantum advantage at the Razborov-Smolensky frontier
 
-- 作者：Ayan Chattaraj, Anirban Majumdar, Dimitrios K. Papoulias, Rahul Srivastava｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13677v1
+- 作者：Libor Caha, Xavier Coiteux-Roy｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15452v1
 
 ### 背景/问题
-The LUX-ZEPLIN (LZ) Collaboration has recently reported a single high-energy nuclear recoil event, LZ230616, at $T_\mathcal{N}= 248 \pm 23 \rm{(stat)} \pm 23 \rm{(sys)}$ keV, with no accompanying excess at lower recoil energies. We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei.
+Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates.
 
 ### 方法
-Using a binned likelihood constructed from the public LZ data and the Feldman-Cousins approach, we determine the $90\%$ CL confidence regions and the local significance of each scenario. Finally, we examine tree-level inelastic scattering as well as loop-induced elastic scattering mediated by the Standard Model Higgs and $Z$ bosons, finding viable DM interpretations of the event.
+The validity of a proposed solution can nevertheless be checked in $AC^0[p]$. Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.
 
 ### 实验/数据
-Using a binned likelihood constructed from the public LZ data and the Feldman-Cousins approach, we determine the $90\%$ CL confidence regions and the local significance of each scenario. For the scalar and vector mediators, such an interpretation requires mass splittings of $|δ|\gtrsim 80$-$100$ keV, whereas for the spin-dependent interactions the data favor a DM interpretation across the entire kinematically accessible range of mass splittings considered.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Finally, we examine tree-level inelastic scattering as well as loop-induced elastic scattering mediated by the Standard Model Higgs and $Z$ bosons, finding viable DM interpretations of the event.
+Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.
 
-### 13. All Gates in the Two-Qutrit Dual-Unitary Hierarchy
+### 16. Akcoglu's maximal ergodic theorem on non-commutative $L_p$-spaces
 
-- 作者：Mateo Cárdenes Wuttig, John Sous, Grace M. Sommers｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13676v1
+- 作者：Hiranmoy Ghorui, Guixiang Hong, Samya Kumar Ray｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15450v1
 
 ### 背景/问题
-Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos. A complete parametrization of their gates is only known for qubits, which lack the perfect two-site gates that maximally scramble local quantum information.
+Let $1<p<\infty$, and let $(\calM,τ)$ be a semifinite von Neumann algebra equipped with a normal faithful semifinite trace $τ$. Let $T:L_p(\calM)\to L_p(\calM)$ be a positive contraction on the associated non-commutative $L_p$-space.
 
 ### 方法
-Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -286,155 +344,155 @@ Dual-unitary circuits, which remain unitary when space and time are exchanged, a
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-These parametrizations constrain the dynamics of the corresponding circuits: they determine sufficient conditions for mixing and bound how fast operators spread.
+Our argument avoids the use of dilation, which is unavailable for general positive contractions in the non-commutative setting, and yields a completely new proof of Akcoglu's maximal ergodic theorem even in the classical setting.
 
-### 14. ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks
+### 17. Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection
 
-- 作者：Junfei Zhan, Hanlin Cai, Tengjiao He, Ozgur B. Akan｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13674v1
+- 作者：Md Mizanur Rahaman Nayan, Azad J Naeemi｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15449v1
 
 ### 背景/问题
-Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource costs vary across model scales.
+Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions.
 
 ### 方法
-Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource costs vary across model scales. We propose ORBIT (Online Robust Battery- Aware Inference Scheduling on Two Timescales), which combines hardware profiling with online Lyapunov scheduling. Profiling identifies a compact set of deployable configurations, while the per-slot scheduler controls task admission, model tier, and serving mode from the current system state.
+Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions.
 
 ### 实验/数据
-Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. We propose ORBIT (Online Robust Battery- Aware Inference Scheduling on Two Timescales), which combines hardware profiling with online Lyapunov scheduling.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-On the four-satellite mainline, ORBIT sustains the 7B split with 2.0% downtime and satisfies the 5% service-level agreement (SLA).
+Implemented in TSMC 28nm, we achieves 2.1 ns latency and 0.51 pJ/search, with 7.4x lower energy and 17.4x smaller area than Winner-Takes-All (WTA) tree baseline at matched accuracy of 92% on CIFAR-10.
 
-### 15. A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes
+### 18. Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization
 
-- 作者：Yoji Uchiyama, Kenta Kasai｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13664v1
+- 作者：Weibo Gao, Xingyu Wu, Kay Chen Tan｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15448v1
 
 ### 背景/问题
-We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. In a suitable basis, each sparse binary block in the second lift represents multiplication by a finite-field element.
+Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms.
 
 ### 方法
-We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. On the $[[1458,486,14]]$ code over a depolarizing channel with perfect syndrome measurements, the observed frame error rate at depolarizing probability $0.050$ was $4.07\times10^{-4}$ for the binary decoder and $1.07\times10^{-6}$ for the proposed decoder, about $1/380$ of the binary decoder's rate.
+However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. To address this challenge, we propose \textbf{UniCMO}, a pretrained \textbf{Uni}fied \textbf{C}onstrained \textbf{M}ulti-Objective \textbf{O}ptimizer that learns to generate candidate populations conditioned on current and historical search states. Experiments demonstrate the generalization and dimensional scalability of UniCMO, with a single model surpassing the strongest teacher in seven of eight hypervolume ratio comparisons and achieving the highest aggregate ratios across all evaluated dimensionalities in out-of-distribution settings.
 
 ### 实验/数据
-In a suitable basis, each sparse binary block in the second lift represents multiplication by a finite-field element.
+Experiments demonstrate the generalization and dimensional scalability of UniCMO, with a single model surpassing the strongest teacher in seven of eight hypervolume ratio comparisons and achieving the highest aggregate ratios across all evaluated dimensionalities in out-of-distribution settings.
 
 ### 结果
-We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. In a suitable basis, each sparse binary block in the second lift represents multiplication by a finite-field element.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-On the $[[1458,486,14]]$ code over a depolarizing channel with perfect syndrome measurements, the observed frame error rate at depolarizing probability $0.050$ was $4.07\times10^{-4}$ for the binary decoder and $1.07\times10^{-6}$ for the proposed decoder, about $1/380$ of the binary decoder's rate.
+Experiments demonstrate the generalization and dimensional scalability of UniCMO, with a single model surpassing the strongest teacher in seven of eight hypervolume ratio comparisons and achieving the highest aggregate ratios across all evaluated dimensionalities in out-of-distribution settings.
 
-### 16. Sound tracks of government-released videos of unidentified anomalous phenomena reveal how the videos were recorded, copied, and processed
+### 19. MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems
 
-- 作者：Jacob Haqq-Misra, Ravi Kopparapu, Omer Eldadi, Celia Blanco, Alex Delacroix, Michael Shermer, Abraham Loeb｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13663v1
+- 作者：Henrik Stooß, Philip Loche, Adyant Agrawal, Maximilian R. Becker, Kira Fischer, Simon Gravelle, Philipp Stärk, Alexander Schlaich｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15435v1
 
 ### 背景/问题
-By November 2026 the U.S. Department of War's PURSUE program and the All-domain Anomaly Resolution Office (AARO) had released 186 video and audio records of unidentified anomalous phenomena (UAP), with little information about how each file was made.
+We present MAICoS (Molecular Analysis for Interfacial and Confined Systems), an open-source Python library for analyzing molecular simulations of interfacial and confined systems. Built on MDAnalysis, MAICoS computes density, velocity, orientation, and dielectric profiles in planar, cylindrical, and spherical geometry as well as planar and cylindrical pair distribution functions.
 
 ### 方法
-Audio forensics alone may not identify UAP but can check a released record's integrity.
+We present MAICoS (Molecular Analysis for Interfacial and Confined Systems), an open-source Python library for analyzing molecular simulations of interfacial and confined systems. Since all geometries are treated within the same framework, interfacial quantities of different systems become quantitatively comparable. Besides presenting MAICoS itself, we show how the performed analyses can serve as input for effective models relevant for coarse-graining and analytical theories.
 
 ### 实验/数据
-未在摘要中明确给出。
+We present MAICoS (Molecular Analysis for Interfacial and Confined Systems), an open-source Python library for analyzing molecular simulations of interfacial and confined systems. For the droplet, the Laplace compression of the water core yields an interfacial tension of $49\,\mathrm{mN\,m^{-1}}$, close to the experimental value, and the electrostatic interfacial potential of $-0.35\,$V agrees with that of the planar water-hexane interface.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Audio forensics alone may not identify UAP but can check a released record's integrity.
+Besides presenting MAICoS itself, we show how the performed analyses can serve as input for effective models relevant for coarse-graining and analytical theories.
 
-### 17. Why Does Deep Learning Generalize? Coherent Fitting
+### 20. When English Says Only "You": Script and Social Register in LLM Generation
 
-- 作者：Takuo Hamaguchi｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13660v1
+- 作者：Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15419v1
 
 ### 背景/问题
-Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting?
+Does requesting Latin-script romanization change the address register an LLM chooses when translating English "you"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts.
 
 ### 方法
-Why do deep learning models memorize 100% random labels yet generalize on structured data? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy.
+We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Urdu moves like Hindi; Russian loses sensitivity, mostly through one or two models.
 
 ### 实验/数据
-Why do deep learning models memorize 100% random labels yet generalize on structured data? To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.
-
-### 结果
 未在摘要中明确给出。
 
+### 结果
+Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LLM judges.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.
+Partial post-review human analyses do not replace submitted results: Telugu agreement is below the registered gate, pooled judge-human kappa gaps exceed 0.10 at point estimate for Hindi and Telugu (each informative pooled interval includes 0.10; Kannada's are zero-width), and paired human-label delta is not estimable.
 
-### 18. A general discussion on the relation between divergences in the dynamical Casimir effect and the discontinuities in the velocity and acceleration of the mirror
+### 21. Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes
 
-- 作者：Odemar Julião do N. Neto, Maxwell F. de Araújo, Stanley S. Coelho, Danilo T. Alves｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13659v1
+- 作者：Homayoon Beigi｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15412v1
 
 ### 背景/问题
-Considering a real massless scalar field in a two-dimensional spacetime, Moore [J. Math.
+Robots repeat their tasks, but the trip, payload, friction, or tempo changes between repetitions. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al.
 
 ### 方法
-未在摘要中明确给出。
+(1990, 1993), tested then on a piezoelectric actuator, learns a local model of the robot at every sampling instant across the repetitions. With its model held over a trip, a change of the plant reaches its position error only through its prediction error.
 
 ### 实验/数据
-Considering a real massless scalar field in a two-dimensional spacetime, Moore [J. In this way, Moore showed that even by considering that the field in the cavity initially has a finite energy equal to the static Casimir energy, its subsequent energy can diverge once one of the mirrors begins to move.
-
-### 结果
 未在摘要中明确给出。
 
+### 结果
+There the ELSTR alone tracked significantly better than the strongest classical iterative learning control (ILC) in 48 and worse in 4, all on the muscle joint. Over the 70, the ELSTR+ref tracked significantly better than the ELSTR alone in 41 and worse in 6. On the robots a later joint commissioning of the base did as well or better without learning.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-In this way, our results generalize the corresponding discussions found in the literature.
+The ELSTR alone lost under 2% there.
 
-### 19. A standardized schema for automated meta-analysis of white-matter tracts literature
+### 22. M2-brane $S^3/\mathbb Z_k$ instantons in mass deformed ABJM
 
-- 作者：Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13658v1
+- 作者：Zihan Wang｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15410v1
 
 ### 背景/问题
-Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals.
+We study Euclidean M2-brane instantons wrapping $S^3/\mathbb Z_k$ in the deformed eleven-dimensional background dual to ABJM theory with a one-parameter mass deformation. The deformation lifts the zero modes that were present in the undeformed background.
 
 ### 方法
-To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001).
+For the remaining mixed world-sheet instanton sector, we propose possible M2-brane embeddings.
 
 ### 实验/数据
-Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001).
+未在摘要中明确给出。
 
 ### 结果
-Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001).
+The deformation lifts the zero modes that were present in the undeformed background.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.
+The bosonic-, fermionic-, and mixed-vertex contributions to the free energy cancel for all values of $\varkappa$, which provides further evidence in support of the M2-ensemble proposal where the instanton contribution is conjectured to be one-loop exact.
 
-### 20. Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders
+### 23. Screened massive expansion of Yang-Mills theory in first-order form
 
-- 作者：Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti, Prashant Singh｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13657v1
+- 作者：S. Martins-Filho, G. Krein｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15406v1
 
 ### 背景/问题
-Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics.
+Yang-Mills theory has long served as a laboratory for exploring gravity. In its first-order formulation, this analogy becomes particularly structural: in both theories, the introduction of an auxiliary field reduces all self-interactions to a single momentum-independent cubic vertex.
 
 ### 方法
-We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. We test the approach on an idealized Gaussian bump-hunt, and on a more realistic non-resonant mono-jet dark matter search at the Large Hadron Collider.
+Here, we consider Yang-Mills theory, whose infrared behavior is known from lattice simulations, to test in this formulation the screened massive expansion, a nonperturbative approach that uses only perturbative tools.
 
 ### 实验/数据
-Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. Its backbone also provides a starting point that can be adapted to a chosen region by fine-tuning with far less data than training from scratch.
+In its first-order formulation, this analogy becomes particularly structural: in both theories, the introduction of an auxiliary field reduces all self-interactions to a single momentum-independent cubic vertex. Here, we consider Yang-Mills theory, whose infrared behavior is known from lattice simulations, to test in this formulation the screened massive expansion, a nonperturbative approach that uses only perturbative tools. First, we show that renormalizing the gauge field, the ghosts and the coupling as in the second-order theory makes all Green's functions of the gauge field finite to all orders, while the auxiliary field needs no renormalization.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-These results thus motivate a unified learning approach with collider simulations as we head towards building a foundation model for collider analysis in the near future.
+Although the mass parameter $m$ differs considerably between the first- and second-order formulations, the gauge-independent poles of the gluon propagator remain close.
 
-### 21. All's Fair that Ends Fair? Reconfiguring Proportional Committees with Ordinal Preferences
+### 24. Gaussian and Brownian limits in real-analytic dynamics of zero topological entropy
 
-- 作者：Chris Dong, Jannik Peters｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13647v1
+- 作者：Matthew J. Colbrook, George Stepaniants｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15404v1
 
 ### 背景/问题
-We study the proportional multiwinner voting problem with ordinal preferences from the perspective of combinatorial reconfiguration. Given two committees, we say that these are connected within a proportionality notion if, starting from one committee, we can swap out single candidates until we arrive at the other while maintaining proportionality at each step.
+We construct a real-analytic flow on a closed five-dimensional manifold. The flow and its time-$1/m$ maps, $m=1,2,\ldots$, have zero topological entropy and preserve a common analytic volume form of mass one.
 
 ### 方法
 未在摘要中明确给出。
@@ -446,38 +504,38 @@ We study the proportional multiwinner voting problem with ordinal preferences fr
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Finally, we consider the notion of local-stability and obtain similar results compared to the rank-based notions: while we cannot always connect two locally stable committees while maintaining local stability, we can guarantee connection by allowing the interim committees to satisfy a parameterized version of local stability.
+Varying the interval exchange gives infinitely many growth exponents for the integral of the form along the base flow.
 
-### 22. Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables
+### 25. SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs
 
-- 作者：Shu Chi｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13640v1
+- 作者：Luis Vasquez-Reina｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15396v1
 
 ### 背景/问题
-Clausal proof systems without new variables capture what SAT solvers can certify on the input alphabet. Buss and Thapen (2021) showed that, with clause deletion, DRAT$^-$, DSPR$^-$ and DPR$^-$ are polynomially equivalent, and singled out the relative strength of DPR$^-$ and deletion substitution redundancy (DSR$^-$) as an open question.
+Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model in which the reasoning language is a per-request controllable parameter at inference time.
 
 ### 方法
-未在摘要中明确给出。
+Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model in which the reasoning language is a per-request controllable parameter at inference time.
 
 ### 实验/数据
-A substitution step for a clause $C$ is simulated in place: after one Davis-Putnam elimination, a variable of $C$ acts as a switch, the substituted clauses are renamed on the branch where $C$ is false, and the database is restored exactly.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The main results are formally verified in Lean 4.
+Following current literature, we position this SFT as a format-instilling cold-start whose task-accuracy cost should be recoverable with multilingual RL.
 
-### 23. Safe Deployment-Time Learning from Untrusted Users
+### 26. Coding Agents Can Hide and Restore Facts in Model Weights
 
-- 作者：Derda Kaymak, Bing Liu｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13633v1
+- 作者：Avinash Goutham Aluguvelly｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15395v1
 
 ### 背景/问题
-An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one.
+Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them.
 
 ### 方法
-A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed.
+Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a limited budget of forward passes to check its work.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -486,35 +544,35 @@ A practical pipeline, which we call DTL, checks each label against a vision-lang
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.
+An audit by a capable agent that recovers nothing does not show that the facts were removed, and should be reported as a failure to recover.
 
-### 24. Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts
+### 27. The signature of the crossing matrix controls the chaos-integrability transition in multi-species double-scaled SYK
 
-- 作者：Cumhur Erkut, Daniel Zielasko｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13629v1
+- 作者：Hao Dai, Yu-Ge Chen, Li-Guo Qin, Li-Jun Tian｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15385v1
 
 ### 背景/问题
-Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system.
+For symmetric crossing matrices with positive couplings, the chaos-integrability transition of double-scaled SYK chords is constrained by the signature of $M$. The saddle equations follow from a convex functional exactly when $M$ is positive semidefinite, so all-ones, symmetric rank-one and semidefinite block-diagonal $M$ are trivial; a transition requires a negative eigenvalue, though the indefinite cone exceeds the wedge.
 
 ### 方法
-In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer (policy architect), an Artifact (triage scheduling interface), and Users (four parallel clinician archetypes) under the DAU framework across interlocked Markov blankets. Grounded in active inference, our framework formalizes interface calibration as sensory likelihood precision and quantifies mutual predictability via the bidirectional Synchronization Index (SI), Variational Free Energy (VFE), and Expected Free Energy (EFE) decomposed into epistemic and pragmatic components.
+The other sign: one negative coupling removes the saddle above a critical length, two exponentials give an $O(β)$ tower, and the non-Hermitian all-ones model is protected by the collapse, its saddle becoming complex only above the fold.
 
 ### 实验/数据
-未在摘要中明确给出。
+It is a two-field fold: for $M=[[1,s],[s,s^2x]]$ it exists only in a window of $x$ ending at $x_*=0.2155\pm0.002$ ($βJ=50$), where the jump vanishes as $\sqrt{x_*-x}$, and ends at $s_c=0.559$ in the length direction.
 
 ### 结果
-On the other hand, the weakest increases equity distress by a factor of three, and doubles cognitive overload.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-A systematic blanket-noise sweep demonstrates a generalizable, monotonic relationship between interface likelihood noise, synchronization collapse, and operator precision rigidity.
+New physics requires new crossings, not new species.
 
-### 25. Coarse Lodato Proximities
+### 28. Weil divisors and accumulating jumping numbers
 
-- 作者：Ivy Dey, Arthur Hawkins, Mitchell Loh, Jeremy Siegert｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13624v1
+- 作者：Christopher Hacon, Stefano Urbinati｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15378v1
 
 ### 背景/问题
-In this paper we introduce a coarse (large scale) analog of the extant Lodato proximities. We show that all coarse structures induce coarse Lodato proximities, which stands in contrast to the somewhat surprising fact that coarse structures do not always induce coarse proximities.
+In this paper we construct two examples of pathological behaviour of non $\mathbb Q$-Cartier Weil divisors. In the first example, we construct a Gorenstein log canonical threefold $X$ and a numerically Cartier, Weil divisor $D$ such that there does not exist an ample Cartier divisor $A$ for which $\mathcal O _X(m(D+A))$ is generated for all integers $m>0$.
 
 ### 方法
 未在摘要中明确给出。
@@ -526,98 +584,38 @@ In this paper we introduce a coarse (large scale) analog of the extant Lodato pr
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-This work further fills in the landscape of structures in general coarse geometry as well as further describes the duality (or lack thereof) between uniform geometry and coarse geometry.
+Both constructions use the Poincaré bundle on a product of elliptic curves.
 
-### 26. SimNet++: From Real Captures to Physically Interactive Worlds
+### 29. SpectroBench: Can Vision-Language Models Read and Draw Voice?
 
-- 作者：Quan Meng, Snehal Jauhri, Angela Dai｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13621v1
+- 作者：Jie Chu, Ying Wen, Muning Wen｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15377v1
 
 ### 背景/问题
-Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations.
+Vision-language models, or VLMs, now do far more than describe images. They draw pictures and are starting to generate video.
 
 ### 方法
-未在摘要中明确给出。
+Vision-language models, or VLMs, now do far more than describe images. For example, given ten options, the four strongest models we test pick the word spoken by a real person 64% to 76% of the time. However, a 2025 study found VLMs close to random guessing even with four options, which shows how fast these models are improving.
 
 ### 实验/数据
-We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.
+To the best of our knowledge, this is the first work to show that general-purpose VLMs can both read sound content from spectrograms and draw spectrograms that become intelligible speech and music.
 
-### 27. Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2
+### 30. QC-optimal reversible circuits for $n \geq 4$ use at most one maximal Toffoli gate
 
-- 作者：Umair Mehmood Imam｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13614v1
+- 作者：Krzysztof Podlaski, Kamil Szczepanik｜年份：2026｜发布时间：2026-12-09｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.15372v1
 
 ### 背景/问题
-We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages.
-
-### 方法
-We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages.
-
-### 实验/数据
-We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.
-
-### 28. Anomalous Low-Energy Thermal Transport in the 1/9 Magnetization Plateau of a Kagome Antiferromagnet
-
-- 作者：Suguru Hosoi, Andrew AbdelMalak, Jui-Lin Chin, Minseong Lee, Eun Sang Choi, Filip Ronning, Shota Suetsugu, Zhengyang Liao 等｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13609v1
-
-### 背景/问题
-The recently discovered 1/9 magnetization plateau in the kagome antiferromagnet YCu$_3$(OH)$_{6.5}$Br$_{2.5}$ represents a new regime of frustrated quantum magnetism whose microscopic nature remains largely unexplored. Here we report thermal-transport measurements within the lower portion of the 1/9 plateau (14--18 T).
+Reversible circuits are a basic building block of low-energy computing and of quantum computation, and their quality is commonly measured by the quantum cost (QC). On $n$ lines the most expensive gate of the usual libraries is the maximal Toffoli gate, with $n-1$ control lines.
 
 ### 方法
 未在摘要中明确给出。
-
-### 实验/数据
-Below the plateau onset, the longitudinal thermal conductivity $κ_{xx}$ decreases with field, consistent with enhanced spin-phonon scattering. This field evolution occurs while the magnetization remains nearly fixed at 1/9 of the saturation value. The contrast between an incompressible magnetization plateau and the temperature-field evolution of the thermal conductivity suggests that low-energy degrees of freedom within the plateau influence thermal transport.
-
-### 结果
-In contrast, within the plateau, $κ_{xx}$ increases continuously from 14 to 18 T at intermediate temperatures.
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-These results establish anomalous thermal transport within the measured portion of the 1/9 plateau and motivate microscopic theories of its low-energy dynamics.
-
-### 29. An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids
-
-- 作者：Cheng-Hau Yang, Mark C. Messner, Tianchen Hu｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13600v1
-
-### 背景/问题
-Voxel-based fast Fourier transform (FFT) methods enable efficient simulations of complex microstructures on structured grids, but conventional formulations cannot readily accommodate discontinuous interface jumps requiring independent one-sided traces. We address this limitation through an FFT-accelerated finite-volume Shifted Interface Method (FFT-Woodbury SIM) for scalar conduction problems on unfitted Cartesian grids.
-
-### 方法
-未在摘要中明确给出。
-
-### 实验/数据
-Voxel-based fast Fourier transform (FFT) methods enable efficient simulations of complex microstructures on structured grids, but conventional formulations cannot readily accommodate discontinuous interface jumps requiring independent one-sided traces. To preserve second-order local flux accuracy under interface shifting, a two-stage, one-sided quadratic patch recovery reconstructs independent field traces and true-normal fluxes at the physical interface, combines them into a weighted shared Robin flux, and transfers the resulting one-sided fluxes to Cartesian surrogate facets through a flux-constrained fit.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-Across all 2D and 3D benchmarks considered, FFT-Woodbury SIM achieves smaller errors or reference-relative discrepancies at lower serial assembly-plus-solve cost than the tested IFM discretizations.
-
-### 30. Linear Stability in the Finite-Dimensional $P_λ$ Problem near $λ=1$
-
-- 作者：Beata Deregowska, Barbara Lewandowska｜年份：2026｜发布时间：2026-12-08｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.13590v1
-
-### 背景/问题
-Let $V$ be an $n$-dimensional real Banach space with absolute projection constant at most $1+\varepsilon$, where $0\leq\varepsilon<1/21$. We show that $$ d(V,\ell_\infty^n)\leq 1+\frac{22\varepsilon}{1-21\varepsilon}.
-
-### 方法
-The linear order is optimal, since $d(V,\ell_\infty^n)-1\geqλ(V)-1$ and $λ(V)$ can approach one from above even in dimension two.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -626,4 +624,4 @@ The linear order is optimal, since $d(V,\ell_\infty^n)-1\geqλ(V)-1$ and $λ(V)$
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our counterexamples can be chosen arbitrarily close to Euclidean space in each dimension $n\geq3$.
+Consequently, an exact synthesis algorithm may discard every candidate circuit with two maximal gates.
