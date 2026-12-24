@@ -1,4 +1,4 @@
-# CausalRadar 日报 - 2026-12-23
+# CausalRadar 日报 - 2026-12-24
 
 - 新增条目数：**30**
 - 数据源：arXiv / Semantic Scholar /（可选）Google Scholar
@@ -8,18 +8,18 @@
 
 ## 今日新增（按相关度排序）
 
-### 1. Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
+### 1. New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis
 
-- 作者：Hojune Kim, Vishal Subbiah, Kota Kondo, Evonne Johnson, Timothy Chen, Mac Schwager｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**7.00**
-- 链接：https://arxiv.org/abs/2612.37691v1
+- 作者：Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**6.50**
+- 链接：https://arxiv.org/abs/2612.39749v1
 
-> 命中：hit_scenario=['ads']；hit_abstract=['policy learning']
+> 命中：hit_title=['CATE']
 
 ### 背景/问题
-Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction.
+We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound.
 
 ### 方法
-A video model can instead generate one from an image and an instruction. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects.
+We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo).
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -28,64 +28,20 @@ A video model can instead generate one from an image and an instruction. We pres
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Project website: https://hojjunekim.github.io/kit
+At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.
 
-### 2. Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+### 2. Complexity of Real-Time Quantum Impurity Dynamics
 
-- 作者：Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**6.50**
-- 链接：https://arxiv.org/abs/2612.37736v1
-
-> 命中：hit_title=['policy learning']
-
-### 背景/问题
-Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents.
-
-### 方法
-未在摘要中明确给出。
-
-### 实验/数据
-Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data.
-
-### 结果
-Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.
-
-### 3. Instanton-induced proton decay in flavour deconstruction models
-
-- 作者：Joe Davighi, Marko Pesut｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.37727v1
-
-> 命中：hit_scenario=['ads']
-
-### 背景/问题
-Flavour deconstruction seeks to explain the hierarchies in fermion masses and mixings by splitting the Standard Model gauge symmetry into different factors acting on the different families. This gauge structure immediately leads to enhanced instanton effects, because only one generation of fermions is needed to soak up the zero modes mandated by an instanton.
-
-### 方法
-Flavour deconstruction seeks to explain the hierarchies in fermion masses and mixings by splitting the Standard Model gauge symmetry into different factors acting on the different families. This generates $ΔB = 1$ processes absent in the Standard Model, even though all the renormalisable interactions of the model preserve baryon number. We systematically calculate the instanton-induced proton decay signatures in multi-scale deconstruction models addressing the flavour puzzle.
-
-### 实验/数据
-未在摘要中明确给出。
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-Proton decay rules out otherwise-allowed regions of parameter space with a large coupling to the third generation, even for gauge boson masses exceeding 100 TeV.
-
-### 4. Sample rates for covariance estimation on the sphere
-
-- 作者：Felipe Marceca, Jose Luis Romero, Michael Speckbacher｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.37746v1
+- 作者：Aaron Trowbridge｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.39674v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain. Importantly, we consider domains with potentially intricate geometry, as needed in applications to geophysics.
+Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state.
 
 ### 方法
-Specifically, we identify different regimes depending on whether the domain contains pairs of points realizing all possible distances on the sphere. To prove the results, we develop precise non-asymptotic estimates for the eigenvalues of concentration operators, which quantify the extent to which functions with bounded spherical harmonic degree can be concentrated on a given spherical domain.
+Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\log^2)$ gapless $T=0$ mode lower bound. Conversely, for time-independent $L$-level Hamiltonians at $β=\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\mathrm{orb}}=1$, $U n_\uparrow n_\downarrow$, even with $E/Δ=\mathrm{poly}(L)$ and $1/\mathrm{poly}(L)$-wide Lorentzians) and a $\le 4$-wave $12$-mode bosonic impurity; at $β=0$ they are DQC1-complete with $O(\log L)$ orbitals.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -94,102 +50,100 @@ Specifically, we identify different regimes depending on whether the domain cont
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-To prove the results, we develop precise non-asymptotic estimates for the eigenvalues of concentration operators, which quantify the extent to which functions with bounded spherical harmonic degree can be concentrated on a given spherical domain.
+All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.
 
-### 5. From Boundary Data to Bound States V: Nonlocal-in-time effects
+### 3. Smooth Mixing Pseudo-Rotations of the Disc
 
-- 作者：Rafael A. Porto｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.37714v1
+- 作者：Jian Wang, Pengzheng Yu, Qinglong Zhou｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.39671v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-The boundary-to-bound (B2B) correspondence, which relates generic motion and gravitational-wave emission from hyperbolic and elliptic orbits, has been established for dynamics that is local in time. Except for logarithms of the binding energy, nonlocal-in-time tail effects preclude a direct application to orbits of arbitrary eccentricity.
+We construct smooth, strongly mixing, area-preserving pseudo-rotations of the closed disc as $C^\infty$ limits of conjugates of a single irrational rotation. This answers several open questions concerning pseudo-rotations of the disc.
 
 ### 方法
 未在摘要中明确给出。
 
 ### 实验/数据
-We conclude with a discussion of several open questions: how to incorporate scattering data truncated in the Post-Minkowskian (PM) expansion, how to extend the nonlocal B2B correspondence beyond the leading tail, and how to bring conservative tail effects into the B2B waveform map.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We conclude with a discussion of several open questions: how to incorporate scattering data truncated in the Post-Minkowskian (PM) expansion, how to extend the nonlocal B2B correspondence beyond the leading tail, and how to bring conservative tail effects into the B2B waveform map.
+This yields a recurrence relation for correlations across successive stages of the construction, which allows us to prove their decay at all large times, including the closest returns of the underlying rotation.
 
-### 6. ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding
+### 4. MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 
-- 作者：Ramy E. Ali｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.37644v1
-
-> 命中：hit_abstract=['CATE']
+- 作者：Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39768v1
 
 ### 背景/问题
-Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries.
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average.
 
 ### 方法
-Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity models (ParM) approximate these combinations but must be trained per deployed model and handle only stragglers.
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model.
 
 ### 实验/数据
-Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions.
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures.
 
 ### 结果
-With 12 queries and two randomly located Gaussian faults, ReSyst with 24 workers outperforms the ApproxIFER baseline with 28 workers by 2.8-27.1 percentage points across all tasks.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Accurate localization cannot compensate for a large coding mismatch: on speech with 28 workers, our locator gains 3.3 points over ApproxIFER's, whereas our encoding and reconstruction gain 28.3 points.
+Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.
 
-### 7. EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+### 5. The non-Abelian D-brane effective action from the Drinfeld associator
 
-- 作者：Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha, Alex Trevithick, Shalini De Mello, Hanbyul Joo｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37754v1
+- 作者：Vishnu Jejjala｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39767v1
 
 ### 背景/问题
-In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion.
+We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections.
 
 ### 方法
-We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion.
+未在摘要中明确给出。
 
 ### 实验/数据
-On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.
+We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. At each multiplicity, we subtract the complete tree amplitude of the lower interactions and express the remaining local contact in field strengths and covariant derivatives.
 
 ### 结果
-On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.
+At this order, we verify that fluctuations about constant Cartan magnetic fields in common planes receive no mass shift.
 
-### 8. Testing the classicality of spin at particle colliders
+### 6. The order of the top Hodge class on $\mathscr A_g$ and $\mathscr M_g$
 
-- 作者：Ida Asljung, Radoslaw Grabarczyk｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37750v1
+- 作者：Emma Bishop, Michael Ruofan Zeng｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39762v1
 
 ### 背景/问题
-We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$.
+For $g\geq2$, we show that pullback along the Torelli morphism $τ_g:\mathscr M_g\rightarrow\mathscr A_g$ in characteristic 0 halves the order of every positive power of the top Hodge class $λ_g$. More precisely, for $i\geq 1$ let $n_i$ be the greatest common divisor of $p^{2i}-1$ over all primes $p>2i+1$.
 
 ### 方法
-We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles.
+未在摘要中明确给出。
 
 ### 实验/数据
-未在摘要中明确给出。
+We prove that for every $m\geq 1$, $λ_g^m$ has order $n_g$ on $\mathscr A_g$ and $n_g/2$ on $\mathscr M_g$, both in integral Chow over every field of characteristic $0$ and in integral Betti cohomology over $\mathbb C$. On $\mathscr A_g$, we go further and determine the orders over every field of positive characteristic and over $\mathbb Z$.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Next, we derive a new witness for excluding classical LHVTs of spin-1 particle decays using nonresonant $ZZ$ production at the LHC as well as $H\rightarrow Z Z^{*}$ decays.
+For families of curves, we obtain sharp integral refinements of Mumford's relations.
 
-### 9. Finding the sink of an acyclic unique sink orientation takes superpolynomial time
+### 7. Explicit logarithmic-depth block encodings of the Fermi-Hubbard model
 
-- 作者：Julia Baligacs, Yann Disser, Nils Mosis｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37748v1
+- 作者：Filippo Della Chiara, Yizhi Shen, Martina Nibbi, Roel Van Beeumen｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39759v1
 
 ### 背景/问题
-A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles.
+Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost. We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework.
 
 ### 方法
-未在摘要中明确给出。
+We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework. Assuming all-to-all connectivity and parallel execution of disjoint gates, our block encodings for an $N$-site model achieve $O(\log N)$ depth on $O(N)$ qubits, reducing the space-time volume per query from $Θ(N^2)$ for conventional unary-iteration LCU constructions to $O(N\log N)$ while retaining comparable normalization factors. Our results demonstrate a systematic approach to exploiting the structure of fermionic Hamiltonians to construct efficient block encodings.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -198,158 +152,158 @@ A unique sink orientation (USO) is an orientation of the edges of the hypercube 
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The previously best known lower bounds were $Ω(n)$ for randomized and $Ω(n^2/\log n)$ for deterministic algorithms.
+Our results demonstrate a systematic approach to exploiting the structure of fermionic Hamiltonians to construct efficient block encodings.
 
-### 10. The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect
+### 8. Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference
 
-- 作者：Diana Golovanova, Binghai Yan, Tobias Holder｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37747v1
+- 作者：Jiawei Shan, Chi-Shian Dai, Jiwei Zhao｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39758v1
 
 ### 背景/问题
-Even though the spin Hall effect is an established means of generating spin currents, the conventional definition of spin current is not conserved. More recent formulations of a conserved spin current show gauge-dependence, are formulated for Abelian cases or applied under a set of narrow assumptions.
+Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts.
 
 ### 方法
-未在摘要中明确给出。
+Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. In this paper, we propose a principled framework that answers both questions. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.
 
 ### 实验/数据
-未在摘要中明确给出。
+However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-This theory is well-suited for ab initio calculations and provides a microscopic foundation to describe spin transport in all spintronic materials.
+Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.
 
-### 11. Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
+### 9. Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
 
-- 作者：Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37744v1
+- 作者：Jihyuk Byun, Jungmyung Wi, Geewook Kim｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39754v1
 
 ### 背景/问题
-Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets.
+Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none.
 
 ### 方法
-Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses.
+Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all.
 
 ### 实验/数据
-Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.
+A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.
 
-### 12. VOVR: Effective Vision-Only Video Restoration
+### 10. Continuous Best-Response Dynamics in Concave Games
 
-- 作者：Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37737v1
+- 作者：Abheek Ghosh｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39751v1
 
 ### 背景/问题
-Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synthesis (e.g., T2V-based methods).
+We study the convergence of continuous best-response dynamics in concave games. Each player continuously adjusts her action toward a best response.
 
 ### 方法
-Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synthesis (e.g., T2V-based methods). We investigate whether training a generative VR model purely on visual data offers an effective alternative to adapting these T2I/T2V backbones, and propose VOVR, a native Vision-Only Video Restoration model.
+未在摘要中明确给出。
 
 ### 实验/数据
-Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. In addition, the synthesis-oriented nature of the T2I or T2V backbones, even finetuned on low-quality (LQ) and high-quality (HQ) paired data, can make it difficult to keep generated details faithfully constrained by the observed input. We investigate whether training a generative VR model purely on visual data offers an effective alternative to adapting these T2I/T2V backbones, and propose VOVR, a native Vision-Only Video Restoration model.
+未在摘要中明确给出。
 
 ### 结果
-Extensive experiments demonstrate that VOVR achieves strong video quality compared with state-of-the-art generative VSR/VR methods, restoring rich spatial details with temporal coherence, all with one-step inference.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Code can be found at https://github.com/PolyU-VCLab/VOVR.
+In several cases, our constructions show that the conditions for convergence are sharp.
 
-### 13. Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
+### 11. Prescribing the shortest trade in a simple game
 
-- 作者：Adnan Faisal, Shiti Chowdhury, Ajwad Abrar｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37735v1
+- 作者：Bing Han｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39748v1
 
 ### 背景/问题
-Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race.
+A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\log q/\log\log q$.
 
 ### 方法
-Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.
+The increase in length is fixed before we encode the remainder of the target.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.
+Under the additional requirement that every identification of two voters gives a threshold function, we realize intervals of dimensions up to the sharp upper endpoints.
 
-### 14. Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
+### 12. Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact
 
-- 作者：Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37726v1
+- 作者：Kamrul Hasan｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39747v1
 
 ### 背景/问题
-LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers?
+Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results.
 
 ### 方法
-未在摘要中明确给出。
+On our main testbed, tree ensembles exploit the leak under every input transform we tried, and neural models only under a quantile transform.
 
 ### 实验/数据
-未在摘要中明确给出。
+Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods.
+We contribute a leak checker, a reporting checklist and a leak-free unseen-attack baseline for the testbed.
 
-### 15. Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy
+### 13. An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture
 
-- 作者：Alejandro O. Chara, Sara E. Purdue, Elizabeth R. Lucas, Robert J. Webster, Lara F. Harvey｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37721v1
+- 作者：Yangyan Gu, Rongxing Xu｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39746v1
 
 ### 背景/问题
-We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid.
+A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\ge2$, let $λ(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$.
 
 ### 方法
-We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six attending gynecologists and two fellows specializing in complex benign gynecology examined the model externally and hysteroscopically and completed a 15-item questionnaire using a 5-point Likert scale.
-
-### 实验/数据
-We measured the dimensions and tensile properties of four models for comparison with published data on human uterine tissue.
-
-### 结果
 未在摘要中明确给出。
 
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+Soc.}, 2018]}} improved the bound to $λ(t)\le t-1$ for $t\ge3$. \] For all sufficiently large $t$, this also improves the upper bound on $λ(t)$.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Despite differences in width and mechanical properties compared with human uteri, expert assessments support the model's potential use for hysteroscopic myomectomy training and device evaluation.
+\] For all sufficiently large $t$, this also improves the upper bound on $λ(t)$.
 
-### 16. Grey-Body Factors, Absorption Cross Sections, and Hawking Radiation of the Bardeen Black Hole
+### 14. Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
 
-- 作者：Can Ertugay｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37720v1
+- 作者：Lennart Röstel, Johannes Pitz, Leon Sievers, Berthold Bäuml｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39744v1
 
 ### 背景/问题
-Grey-body factors describe what fraction of a wave escapes the black hole's exterior curvature barrier. We calculate them for massless scalar, electromagnetic, and Dirac fields on the Bardeen black hole, interpreting its regularization length as a quantum-correction parameter.
+We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it.
 
 ### 方法
-For each field, we numerically integrate its radial wave equation outward from the horizon, identify incoming and outgoing waves at large distance, and check that the flux is conserved and the results remain stable when the matching distance is increased. As the black hole approaches extremality, its temperature falls and emission in all three fields is suppressed, most strongly for the electromagnetic field. At low frequencies, scalar absorption approaches the horizon-area limit.
+Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it.
 
 ### 实验/数据
-We calculate them for massless scalar, electromagnetic, and Dirac fields on the Bardeen black hole, interpreting its regularization length as a quantum-correction parameter. For each field, we numerically integrate its radial wave equation outward from the horizon, identify incoming and outgoing waves at large distance, and check that the flux is conserved and the results remain stable when the matching distance is increased. As the black hole approaches extremality, its temperature falls and emission in all three fields is suppressed, most strongly for the electromagnetic field.
+Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.
 
 ### 结果
-For each field, we numerically integrate its radial wave equation outward from the horizon, identify incoming and outgoing waves at large distance, and check that the flux is conserved and the results remain stable when the matching distance is increased.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-After matching the field counts, the earlier WKB calculation reproduces the overall scale of our rates in most cases, but differs by about ten percent for Dirac emission near extremality.
+The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.
 
-### 17. Local determination of low-energy states and gap stability in quantum spin chains
+### 15. The Harness: One Agent Harness for Anything that Acts
 
-- 作者：Stefan Teufel｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37712v1
+- 作者：Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang 等｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39739v1
 
 ### 背景/问题
-Consider a quantum spin chain on $\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$. Assume that $ω_0$ is its only $m$-periodic ground state and that the GNS Hamiltonian of $ω_0$ has a gap $γ>0$ above a simple eigenvalue at zero.
+Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them.
 
 ### 方法
-A uniform gap eventually separates the levels approaching the ground energy from the rest.
+Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -358,75 +312,75 @@ A uniform gap eventually separates the levels approaching the ground energy from
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-With free ends, the splitting between the lowest singlet and triplet decays exponentially with chain length.
+In Minecraft, starting from an empty inventory on an unseen seed with zero game commands, The Harness defeats the Ender Dragon in a single run in 46 min 02 s with zero deaths, with its reflex tree responding in 0.001 s median against 2.25 s for a median model reply.
 
-### 18. Lower Bounds for the Weisfeiler--Leman Algorithm via Implicit Parity Systems
+### 16. Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition
 
-- 作者：Radu Curticapean, Mingjun Liu, Daniel Neuen, Tim Seppelt｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37711v1
+- 作者：Luiz A. Stuani Pereira, Luan Torres｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39735v1
 
 ### 背景/问题
-The $k$-dimensional Weisfeiler--Leman algorithm ($k$-WL) is a simple combinatorial algorithm that was originally designed as a heuristic for the graph isomorphism problem, but which also has surprising connections to areas such as logic, homomorphism counts, linear programming, proof complexity, (symmetric) algebraic complexity, and machine learning. In this work, we obtain several new lower bounds in the context of WL: For every fixed $k \geq 3$, whether two given graphs $G_0,G_1$ are distinguished by $k$-WL cannot be decided (unconditionally) in time $O(n^{k-1-\varepsilon})$ for any $\varepsilon > 0$.
+We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\sim}5400\,M_\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output. We compute, for the first time within this framework, radial energy deposition profiles, per-layer secondary production rates, and differential fluxes of all emerging stable secondaries for the full nuclear CR composition.
 
 ### 方法
-All results are obtained via a unified framework. This unit propagation process is sufficiently general to allow modeling of arbitrary computations.
+We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\sim}5400\,M_\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output. We compute, for the first time within this framework, radial energy deposition profiles, per-layer secondary production rates, and differential fluxes of all emerging stable secondaries for the full nuclear CR composition.
 
 ### 实验/数据
-未在摘要中明确给出。
+We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\sim}5400\,M_\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output.
 
 ### 结果
-This improves over a previous lower bound of $Ω(n^{k/2})$ [JACM 2025] and precisely matches a recently obtained upper bound.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We expect this machinery to have further applications in related areas such as proof complexity.
+Secondary nuclear clusters ($d$, $t$, $^3$He, $α$, and heavier ions up to $Z=26$) emerge only for primaries heavier than protons; light clusters reach ${\approx}32$% of the secondary proton flux for alpha primaries, while heavy-ion fragments remain one to two orders of magnitude below the secondary proton channel.
 
-### 19. Universal coverings, lifts of translations and holomorphic iteration
+### 17. The Sharper Erdős-Turán Inequality
 
-- 作者：Dimitrios Betsakos, Argyrios Christodoulou, Konstantinos Zarvalis｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37704v1
+- 作者：Emanuel Carneiro, Micah B. Milinovich｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39733v1
 
 ### 背景/问题
-Suppose that $Ω$ is a proper subdomain of the complex plane with $Ω+1\subsetΩ$. By lifting the translation $w\mapsto w+1$, under a universal covering map of $Ω$, one can define a holomorphic self-map $φ$ of the unit disc which satisfies Abel's functional equation and has a boundary attracting fixed point.
+We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle.
 
 ### 方法
-未在摘要中明确给出。
+Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms.
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-By lifting the translation $w\mapsto w+1$, under a universal covering map of $Ω$, one can define a holomorphic self-map $φ$ of the unit disc which satisfies Abel's functional equation and has a boundary attracting fixed point.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Finally, we study the backwards dynamics of $φ$ and use our results to prove that when $φ$ is univalent, all backwards iteration sequences of bounded step have the same height, thus settling a conjecture of Poggi-Corradini.
+Using a variation of this method, we give a simple proof of the recent theorem of Shu and Wang, who proved a sharp inequality in terms of the maximum size of a polynomial on the unit circle.
 
-### 20. Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space
+### 18. Boundary Green functions and Minkowski content for chordal SLE with force points on the opposite side
 
-- 作者：Mikhail M. Ivanov, Oliver H. E. Philcox｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37701v1
+- 作者：Dapeng Zhan｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39728v1
 
 ### 背景/问题
-We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. We pay particular attention to the consistent treatment of the dark matter sector and the breaking of degeneracies present in lower-order calculations.
+We study chordal $\mathrm{SLE}_κ(\underlineρ)$ in the upper half-plane from $w$ to $\infty$, with force points $v_m\le\cdots\le v_1\le w$ and weights satisfying $ρ_1+\cdots+ρ_j>-2$ for $1\le j\le m$. We interpret any force point at $w$ as $w^-$.
 
 ### 方法
-We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. Finally, we present fit-ready models for the two-loop power spectrum alone, with the bispectrum, and with the trispectrum. Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\rm max}=0.39$ $h{\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$.
+未在摘要中明确给出。
 
 ### 实验/数据
-We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. We show that the mixed stochastic-deterministic bias operators arise from the response of the noise correlators to long-wavelength deterministic fields, which admits its own bias expansion. Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\rm max}=0.39$ $h{\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$.
+未在摘要中明确给出。
 
 ### 结果
-Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\rm max}=0.39$ $h{\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our models can be readily applied to data from galaxy redshift surveys.
+The exponents in both the Green function and the $L^2$ error estimates can be chosen to depend only on $κ$.
 
-### 21. Kidney Exchange with Outside Options
+### 19. Global stability of the pluriclosed flow on compact Bismut flat manifolds
 
-- 作者：Bertan Turhan｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37700v1
+- 作者：Giuseppe Barbaro, Francesco Pediconi｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39715v1
 
 ### 背景/问题
-Can a kidney exchange program commit to a matching before learning who can receive a transplant outside the exchange? We compare joint allocation with a procedure that first selects a priority exchange and then assigns outside options to the remaining patients.
+We prove the global stability of the pluriclosed flow on compact complex manifolds admitting a Bismut flat metric, that is, each solution exists for all positive times and converges to a Bismut flat metric. To this end, we show that each positive (1,1)-class in the Aeppli cohomology contains a Bismut flat metric.
 
 ### 方法
 未在摘要中明确给出。
@@ -438,184 +392,224 @@ Can a kidney exchange program commit to a matching before learning who can recei
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-When all outside options share an eligibility list, the minimum number of such patients equals both the number of new recipients and the largest gain at any priority cutoff.
+As a consequence, we prove that there are no nonflat Bismut Hermitian Einstein metrics on these manifolds.
 
-### 22. A proposed involution exchanging area and bounce on Dyck paths
+### 20. Classical Simulation of Quantum Annealing via Coherent Cores
 
-- 作者：Einar Steingrímsson｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37690v1
+- 作者：Federico Tomás B. Pérez, Pablo Bermejo, M. Cerezo｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39709v1
 
 ### 背景/问题
-We describe a proposed involution on Dyck paths exchanging area and bounce. To a path $P$ of semilength $n$, with area $A$ and bounce $B$, we assign a partition $λ(P)$ of $\binom n2-A-B$.
+We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution.
 
 ### 方法
-We describe a proposed involution on Dyck paths exchanging area and bounce. A proposed proof of the conjecture will be presented in a companion paper.
+Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.
 
 ### 实验/数据
-未在摘要中明确给出。
+We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. At short annealing times, we reconstruct the correlators from independent simulations of overlapping regions by exploiting representations in which the correlations exhibit a more local structure. Remarkably, all our simulations are performed on a laptop, with representative calculations taking less than 16 seconds at short annealing times and less than 36 minutes at longer times, recorded peak host memory usage below 500MiB, and estimated speedups of up to 184-fold over previously reported tensor-network techniques.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-In particular, can $λ(P)$ be determined directly from $P$, without considering any other path?
+Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.
 
-### 23. Advances on Class 0 Pebbling Properties in Kneser Graphs
+### 21. Auditing language models trained to deny their behaviors: What statement likelihoods reveal
 
-- 作者：Selin Deniz Akdogan, Carl Yerger｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37687v1
+- 作者：Yosef Sokol｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39708v1
 
 ### 背景/问题
-This paper investigates a conjecture of Hurlbert stating that all Kneser graphs of the form $K(2t+1,t)$ for $t\geq 3$ are Class 0 graphs. We look at two of the smallest cases when $t=3$ and $t=4$.
+Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations.
 
 ### 方法
-未在摘要中明确给出。
+Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments.
 
 ### 实验/数据
-未在摘要中明确给出。
+We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. We derived a decision rule from an earlier experiment on the same models.
 
 ### 结果
-We improve the known pebbling upper bound of $K(7,3)$ to 35, proving that it is Class 0. We also improve the upper bound for the pebbling number of $K(9,4)$ to 139.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Lastly, we automate calculating the pebbling bound for all Kneser graphs of the form $K(2t+1,t)$ by presenting code that gives the upper bound for any $t\geq 4$ obtained from generalized tree structure weight function strategies.
+It also does not distinguish between a behavior the model exhibits and one described in its training text.
 
-### 24. Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator
+### 22. Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills
 
-- 作者：Hilma Karlsson, Chathura P. Bandutunga, Erik A. T. Svanberg, Daniel Voigt, Vaishali Adya｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37683v1
+- 作者：Nicolas Cresto, Laurent Freidel, Javier Peraza｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39705v1
 
 ### 背景/问题
-We demonstrate quantum noise locking of a squeezed light source in which the laser frequency serves as the phase actuator. An effective delay between the squeezed and local oscillator paths of an all-fiber, single pass, type-0 PPLN waveguide squeezer at 1545 nm converts laser frequency tuning into homodyne angle control, eliminating the need for fiber stretchers, in-line phase modulators and auxiliary control fields.
+Four-dimensional Yang-Mills contains two integrable sectors, self-dual and anti-self-dual. Each sector possesses an infinite tower of symmetry charges labeled by a spin $s$.
 
 ### 方法
-未在摘要中明确给出。
+In this work, we propose a change of variables which generalizes the $S$-algebra symmetry charges when the two chiralities interact and simplifies the analysis and resolution of the YM equations of motion.
 
 ### 实验/数据
-An effective delay between the squeezed and local oscillator paths of an all-fiber, single pass, type-0 PPLN waveguide squeezer at 1545 nm converts laser frequency tuning into homodyne angle control, eliminating the need for fiber stretchers, in-line phase modulators and auxiliary control fields.
+From this perspective, the new higher-spin variables provide a coordinate system in field space in which classical integrability becomes an organizing principle for their nonlinear dynamics.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Pump power scans for this measurement yield a total efficiency of 66\% and 38.9 mrad of residual phase noise.
+From this perspective, the new higher-spin variables provide a coordinate system in field space in which classical integrability becomes an organizing principle for their nonlinear dynamics.
 
-### 25. Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis
+### 23. Restless Paths, Spanning Trees, and Exploration in Nearly Temporally Acyclic Graphs
 
-- 作者：K. Deshmukh, H. Sana, T. Shenar, M. M. Briel, D. Pauli, S. Janssens, K. Dsilva, P. Huijse 等｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37682v1
+- 作者：Christian Komusiewicz, Diptapriyo Majumdar, Nils Morawietz, Frank Sommer｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39701v1
 
 ### 背景/问题
-Wolf-Rayet (WR) stars are among the final evolutionary stages of the most massive stars. How often they reside in binaries is shaped by stable mass transfer.
+A temporal graph $\mathcal{G}$ is a sequence (G1,...,GL) of graphs defined over the same vertex set but with possibly distinct edge sets. The footprint of such a temporal graph is the union over all graphs.
 
 ### 方法
-For 276 Galactic WR stars with reliable DR4 epoch astrometry, we fitted a cascade of single-star, acceleration + jerk, and Keplerian orbit models. The POSYDON models predict 34-59 orbital detections, a factor of 2-5 more than observed for every model variation. The deficit is concentrated at P~100-2000 d where the models predict mostly post-Case~B systems.
+For the first two problems, however, we present polynomial-time algorithms if the input is a temporally acyclic graph (that is, a temporal graph with fcn = 0).
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-We find 16 WR stars with significant orbital solutions, 12 of which we consider reliable, and 14 with acceleration solutions.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-A smaller post-Case-B population would also mean fewer OB + black hole binaries, and, in turn, fewer merging black hole binaries from this channel.
+In the case of TEMPORAL EXPLORATION, we show hardness even if the footprint contains a single cycle (that is, has feedback edge number 1) and even if all snapshots share a common spanning tree, which solves an open question of Bodlaender and van der Zanden [IPL 2019].
 
-### 26. Quantum Fourier Transforms over Unitary Groups
+### 24. Polydispersity sets the yield threshold as activity carries it from glass to jamming
 
-- 作者：Alexander Schmidhuber, Aram W. Harrow｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37677v1
+- 作者：Amir Shee, Haicen Yue｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39700v1
 
 ### 背景/问题
-Efficient implementations of the quantum Fourier transform are known almost exclusively for finite or abelian groups, yet most fundamental symmetry groups of physics, such as $SU(2)$ and $SO(3)$, are neither. In this work, we construct efficient quantum Fourier transforms over all unitary groups $U(d)$ and $SU(d)$.
+Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear.
 
 ### 方法
 未在摘要中明确给出。
 
 ### 实验/数据
-This gives a simulation of $SU(N)$ gauge theories for all $N$, at a cost that is polynomial in $N$ and in the logarithm of the electric cutoff.
+Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide range of self-propulsion strength, we show that the size distribution enters predominantly through the athermal jamming density, which is set by a single variable combining width and skewness.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Finally, we discuss the hidden subgroup problem over $SU(2)$.
+We explain the universal yield stresses and onsets, as well as the crossover $\mathrm{Pe}_c$, with a microscopic cage-energy theory balancing free-volume caging and compressed-contact elasticity against thermal and active fluctuations.
 
-### 27. Hitting is Nullstellensatz in disguise
+### 25. Planar scaffold duality in association schemes
 
-- 作者：Grigorii Braulov, Yuval Filmus, Alexander V. Smal｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37676v1
+- 作者：Chin-Yen Lee｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39692v1
 
 ### 背景/问题
-Filmus, Hirsch, Riazanov, Smal, and Vinyals introduced the proof system Hitting. They showed that it is quasi-polynomially simulated by tree-like Resolution and polynomially simulated by Extended Frege, and asked whether a weaker standard proof system polynomially simulates Hitting.
+We study Martin's conjecture on scaffold duality in the normalized form proposed by Liang, Tan, Tanaka and Wang. We prove that a commutative association scheme admits a planar dual if and only if it satisfies the normalized dual of every equational scaffold implication valid in all commutative schemes with the same number of classes.
 
 ### 方法
-未在摘要中明确给出。
+We study Martin's conjecture on scaffold duality in the normalized form proposed by Liang, Tan, Tanaka and Wang.
 
 ### 实验/数据
-We settle all other pairwise simulations between these five systems.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We also report a result of Yang showing that Hitting with affine subspaces is polynomially simulated by Extended Frege.
+We also answer a question of Jaeger by constructing a formally self-dual scheme satisfying $K_4$ duality but admitting no planar dual.
 
-### 28. Neural-Network Parametrisations of the $e^+e^- \to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization
+### 26. On the minimum number of balls in finite metric spaces
 
-- 作者：Andrés Pinto, Bogdan Malaescu｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37673v1
+- 作者：Evgeniy Petrov, Igor Potapov｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39688v1
 
 ### 背景/问题
-Precise knowledge of the $e^+e^- \to$ Hadrons cross-sections, and especially the $π^+π^-$ channel that dominates in the low-energy region, is required for data-driven evaluations of the Hadronic-Vacuum-Polarization (HVP) contribution to the muon anomalous magnetic moment. We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $π^+π^-$ channel.
+Let $(X,d)$ be a finite metric space with $|X|=n$. Under the additional condition that the distances from each fixed point to all other points are pairwise distinct, we find the minimum number of balls in $(X,d)$ for every $n$.
 
 ### 方法
-We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $π^+π^-$ channel.
+This gives a corrected and sharp form of the lower bound proposed in Conjecture 6.3 of [16], even under a weaker hypothesis.
 
 ### 实验/数据
-Precise knowledge of the $e^+e^- \to$ Hadrons cross-sections, and especially the $π^+π^-$ channel that dominates in the low-energy region, is required for data-driven evaluations of the Hadronic-Vacuum-Polarization (HVP) contribution to the muon anomalous magnetic moment. We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $π^+π^-$ channel. A three-level closure programme validates the method: repeated pseudo-experiments give a $(-0.03\pm0.02)$% mean integral bias with a 0.21% standard deviation, and the NN-replica uncertainties are statistically calibrated.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Removing the CMD-3 or the KLOE data shifts the result by $-11.5$ and $+4.6\times10^{-10}$ for the global fit, and by $-5.6$ and $+3.2\times10^{-10}$ for the combination of the single-experiment fits, respectively.
+The extremal sequence obtained in this paper is closely related to the sequences A123753, A003314 and A070941 catalogued in the On-Line Encyclopedia of Integer Sequences.
 
-### 29. Generalized $k$-server is competitive on arbitrary metrics
+### 27. The Value of Information and the Distributionally Robust Solution
 
-- 作者：Marcin Bienkowski｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37671v1
+- 作者：Kevin-Martin Aigner, Martin Betz, Florian Rösel, Lars Weidner｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39687v1
 
 ### 背景/问题
-In the generalized $k$-server problem, each of $k$ servers moves in its own metric space. A request consists of one point from each space, and it is served once some server is at the requested point of its space.
+Distributionally robust optimization (DRO) minimizes the worst-case expected cost over an ambiguity set. Solving it can be expensive, and whether its decision improves on the nominal decision, which is optimal for an estimated distribution, is unclear beforehand.
 
 ### 方法
-未在摘要中明确给出。
+On published models, they avoid it in 158 of 162 unit commitment runs but are faster in only 24.
 
 ### 实验/数据
-We show that, for every $k$ and every choice of the metric spaces, there is a deterministic online algorithm whose competitive ratio depends only on $k$.
-
-### 结果
 未在摘要中明确给出。
 
+### 结果
+Solving it can be expensive, and whether its decision improves on the nominal decision, which is optimal for an estimated distribution, is unclear beforehand.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-For the special case of the weighted $k$-server problem, it was also known for $k=3$ (Faghfoor Maghrebi and Zhang, 2026).
+In facility location, they are faster in 13 of 26 runs, including all six in which the DRO solve misses the tolerance within the time limit.
 
-### 30. OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths
+### 28. The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer
 
-- 作者：Lorenzo Benedetti, Simone Magistri, Aniello Panariello, Filippo Rinaldi, Angelo Porrello, Simone Calderara, Andrew D. Bagdanov｜年份：2026｜发布时间：2026-12-22｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.37670v1
+- 作者：Talal Ashraf Butt, Muhammad Iqbal｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39682v1
 
 ### 背景/问题
-Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ.
+Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt.
 
 ### 方法
-Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To jointly estimate these weights, we propose Optimal Transport Layer Alignment (OTLA), a training-free method that casts layer correspondence estimation as a relaxed optimal transport problem.
+Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows.
 
 ### 实验/数据
 未在摘要中明确给出。
 
 ### 结果
-On Qwen2.5, it improves all four IFEval metrics in both expansion and compression.
+This loss remains significant on four of them after a Bonferroni correction. Taken from the other model, the rate does no better than that threshold.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Code is publicly available at https://github.com/lorenzo-27/otla-rebasin
+Evaluations should report accuracy on known and unknown questions separately.
+
+### 29. WSDM Cup: Writing Agents for Community Notes
+
+- 作者：Brad Miller, Nikil Selvam, Jay Baxter, Jiansong Chao, Soham De, Sophie Hilgard, Haiwen Li, Michiel Bakker 等｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39668v1
+
+### 背景/问题
+Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers.
+
+### 方法
+Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentences with supporting links. Community Notes allows proposed notes from humans and AI via a public API.
+
+### 实验/数据
+The organizers provide an open-source Starter Writer for note writing, access to all historical notes and ratings data, a live evaluation protocol, API credits to access X and Grok, and monetary prizes for top performers.
+
+### 结果
+AI note writing has achieved scale and improved coverage: among posts displaying a Helpful note, 64% include a Helpful note written by AI, including 48% that have no human proposed note.
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+The organizers provide an open-source Starter Writer for note writing, access to all historical notes and ratings data, a live evaluation protocol, API credits to access X and Grok, and monetary prizes for top performers.
+
+### 30. Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials
+
+- 作者：Henrie L. Küppers, Bernhard Putzer, Mathias S. Scheurer｜年份：2026｜发布时间：2026-12-23｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.39666v1
+
+### 背景/问题
+Engineering flat bands by hybridizing electronic pockets through the stacking and twisting of two-dimensional materials has seen remarkable progress in recent years. Thus far, the main focus has been on small twist angles and stacks of either identical materials or materials with the same symmetries and very similar band structures, most notably twisted multi-layer graphene or twisted transition metal dichalcogenides.
+
+### 方法
+We start with a general classification of regions in parameter space with an asymptotically crystalline band structure description and show that they all fall into a finite number of classes based on the structure of the underlying continuum model. We demonstrate that the geometric band flattening is reproduced in tight-binding models, even when lattice relaxation is included, and prove that it can be accompanied by non-trivial quantum geometry and topology. Finally, we identify multiple candidate material combinations, using systematic database screenings and large-scale first principles calculations.
+
+### 实验/数据
+Finally, we identify multiple candidate material combinations, using systematic database screenings and large-scale first principles calculations. We hope that our work will set the stage for future experiments exploring the rich physics of these exotic flat-band moiré systems.
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+We hope that our work will set the stage for future experiments exploring the rich physics of these exotic flat-band moiré systems.
