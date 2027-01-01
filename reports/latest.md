@@ -1,4 +1,4 @@
-# CausalRadar 日报 - 2026-12-31
+# CausalRadar 日报 - 2027-01-01
 
 - 新增条目数：**30**
 - 数据源：arXiv / Semantic Scholar /（可选）Google Scholar
@@ -8,128 +8,84 @@
 
 ## 今日新增（按相关度排序）
 
-### 1. Probabilistic Analysis and Dynamic Prediction of the $H$-Index for an Idealized Stochastic Model
+### 1. Strong fixed points of random permutations
 
-- 作者：Edsel A. Pena, William Consagra｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**9.00**
-- 链接：https://arxiv.org/abs/2612.49056v1
-
-> 命中：hit_scenario=['promotion']；hit_abstract=['CATE', 'promotion']
-
-### 背景/问题
-The $H$-index, introduced by Hirsch in \cite{Hirsch2005} and based on a researcher's citations data, is arguably the most-used single-number summary of the productivity and impact of a researcher. The Web of Science, Scopus, Google Scholar and Semantic Scholar all use the $H$-index in their database of scholars.
-
-### 方法
-In this paper we consider an {\em idealized} stochastic model, abbreviated the \MODEL\ model, that accounts for the publication process and the citation processes for each published paper. Under this model, the exact distribution of the $H$-index for a researcher at a given point in time is obtained. The model may not be realistic owing to the effect of time in a researcher's publication productivity, as well as the phenomenon of the ``rich gets richer'' for citations of papers.
-
-### 实验/数据
-The $H$-index, introduced by Hirsch in \cite{Hirsch2005} and based on a researcher's citations data, is arguably the most-used single-number summary of the productivity and impact of a researcher. The Web of Science, Scopus, Google Scholar and Semantic Scholar all use the $H$-index in their database of scholars. The impact of time, publication rate, and citation rate on the $H$-index are also ascertained, as well as the problem of predicting, using a nonparametric prediction interval, the $H$-index of a researcher at some future time, given the publication and citation data up to the current time.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-Some open research problems are indicated for future research.
-
-### 2. Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results
-
-- 作者：Zhen Yang｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**8.50**
-- 链接：https://arxiv.org/abs/2612.49090v1
-
-> 命中：hit_title=['CATE']；hit_abstract=['CATE']
-
-### 背景/问题
-Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth?
-
-### 方法
-Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables.
-
-### 实验/数据
-They solve 5.4% of those in which every number is possible but the table as a whole is too regular for independent experiments, for example because one column equals another plus a constant. A clean report from a language model therefore does not show that the data are real.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-We release the items, all model answers, and code that scores answers and verifies every label.
-
-### 3. When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing
-
-- 作者：Kehan Liu, Zhaoyun Chen, Jingxi Wu, Xinqi Chen, Xianquan Yan｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.49105v1
+- 作者：Charles Burnette｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**5.00**
+- 链接：https://arxiv.org/abs/2612.51193v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\rm sw}=N\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing.
+Let $I_n$ count the strong fixed points of a uniformly chosen permutation of $[n]$. We give two approximations to the distribution of $I_n$.
 
 ### 方法
-The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a uniform distribution over its assigned expert and all unused experts, with the assigned expert remaining the unique top-1 choice. We characterize all extremal hard loads and prove that hard-load vectors must approach this half-dead family as the loss approaches its infimum.
+未在摘要中明确给出。
 
 ### 实验/数据
-Controlled language-model training experiments also produce losses below 1 alongside unused experts and show that Switch regularization can induce negative hard-soft correlation.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-All theorems are formally verified in Lean 4.
+For the count in the random interval it is $(2π^2/3^{n+1})(1-18/n+O(n^{-2}))$.
 
-### 4. Nonrenormalization from degeneracy in scalar-tensor theories---Consistency of two-scale quadratic DHOST
+### 2. Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning
 
-- 作者：Leonardo G. Trombetta｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.49091v1
+- 作者：Oliver Zahn｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**5.00**
+- 链接：https://arxiv.org/abs/2612.51130v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-Scalar-tensor theories with higher-derivative (HD) interactions are of widespread use as modifications of gravity. Degeneracy conditions define a large class of theories known as DHOST containing exactly 2+1 degrees of freedom by preventing the emergence of the Ostrogradsky ghost at all energies.
+Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization.
 
 ### 方法
-未在摘要中明确给出。
+Frontier models meet long inputs by widening the context window. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin).
 
 ### 实验/数据
-This allows to consider the HD operators to be suppressed by a second, lower scale, enabling classical nonlinear regimes with rich phenomenology, such as self-accelerating cosmology and screening mechanisms. Treating these theories as effective field theories (EFT), we study quantum corrections at 1-loop to assess the robustness of the degeneracy conditions and decide whether the nonlinear regimes can exist within the regime of validity.
-
-### 结果
 未在摘要中明确给出。
 
+### 结果
+With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-This generalizes earlier results of Weakly-Broken Galilean invariance in the subclasses of Horndeski and GLPV theories to the full class of shift-symmetric quadratic DHOST theories.
+The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.
 
-### 5. A Toda for massive IIA
+### 3. When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas
 
-- 作者：Matteo Kevin Crisafio｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.49071v1
+- 作者：Y. Santhosh Ashish, Ireddi Rakshitha, Yashwanth Devavarapu｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**5.00**
+- 链接：https://arxiv.org/abs/2612.51079v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-We classify all solutions of massive IIA supergravity on $\mathrm{AdS}_4\times M_6$ that preserve at least $\mathcal{N}=3$ supersymmetry. In particular, we show that the metric and the fluxes can be written in terms of a single function that obeys a deformation of the $\mathrm{SU}(\infty)$-Toda equation.
+Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open.
 
 ### 方法
-未在摘要中明确给出。
+A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty battery, and senders learn a receiver's state only from acknowledgements and received data. In four scenarios they used 9-13% less modelled energy per delivered megabyte without compression and 15-23% less with it, but in every scenario some fixed period delivered as much within 30 ticks (to within two points) without the rules being measurably cheaper.
 
 ### 实验/数据
-Its free energy, at large $N$, matches that of $\mathcal{N}=3$ Chern-Simons-matter theories $\mathrm{U}(N)_{k_1}\times \mathrm{U}(N)_{k_2}$ whose levels sum to the Romans mass, and we conjecture this family to be their gravity dual; we argue that adding D6-branes wrapping $\mathrm{AdS}_4\times \mathbb{RP}^3$ at one end of the $\mathbb{CP}^3$ corresponds to adding flavours in the dual field theory. Interestingly, we discover that the Page charges only depend on data along the symmetry axis, and that the free energy of these families agrees with that of $\mathcal{N}=3$ Chern-Simons-matter necklaces $\mathrm{U}(N)_{k_1}\times\cdots\times \mathrm{U}(N)_{k_n}$ whose Chern-Simons levels sum to the Romans mass; when the Romans mass is non-zero and $n \geq 3$, we provide numerical evidence that these solutions exist.
+Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty battery, and senders learn a receiver's state only from acknowledgements and received data. In a follow-up experiment on new seeds, the learning agent, which replays its own log to find the period that would have worked best, improved on the rules in all five scenarios and on average stayed within two points of the best fixed period's delivery without knowing the scenario.
 
 ### 结果
-未在摘要中明确给出。
+In a follow-up experiment on new seeds, the learning agent, which replays its own log to find the period that would have worked best, improved on the rules in all five scenarios and on average stayed within two points of the best fixed period's delivery without knowing the scenario.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Interestingly, we discover that the Page charges only depend on data along the symmetry axis, and that the free energy of these families agrees with that of $\mathcal{N}=3$ Chern-Simons-matter necklaces $\mathrm{U}(N)_{k_1}\times\cdots\times \mathrm{U}(N)_{k_n}$ whose Chern-Simons levels sum to the Romans mass; when the Romans mass is non-zero and $n \geq 3$, we provide numerical evidence that these solutions exist.
+The findings are limited to this simulator, whose links never fail, and make no claim about deployed systems.
 
-### 6. Stability from symmetry breaking in critical spin liquids
+### 4. Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access
 
-- 作者：Yunchao Zhang｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.49061v1
+- 作者：Achira Lin, Chao Zhang｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**5.00**
+- 链接：https://arxiv.org/abs/2612.51072v1
 
 > 命中：hit_scenario=['ads']
 
 ### 背景/问题
-We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared. The mechanism arises because symmetry breaking can shift how the residual microscopic symmetries act on the infrared degrees of freedom.
+Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D).
 
 ### 方法
-未在摘要中明确给出。
+We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Comparing pointwise rerankers, SetR-style prompting, and decision models inside D guides two systems: RED-Compose for multi-hop-heavy settings and RED-Direct when multi-hop queries are less common.
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -138,64 +94,42 @@ We exhibit how breaking a microscopic lattice symmetry can stabilize a critical 
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Our results establish a route to protecting critical quantum matter through continuously tuning microscopic symmetry.
+In designing memory access, the central question is no longer how to build a whole system from scratch, but how to design, advance, and compose R, E, and D.
 
-### 7. How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration
+### 5. Filtered Tensor Products of Lie Conformal Modules III: Internal Homs, Units and Duality
 
-- 作者：Beining Xu, Qiang Ma, Jiahao Yuan, Sichen Wang, Chengxi Kuang, Yixin Yang, Zhiyuan Wang, Kaidi Xu｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**5.00**
-- 链接：https://arxiv.org/abs/2612.49050v1
-
-> 命中：hit_scenario=['recommendation']
-
-### 背景/问题
-Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list.
-
-### 方法
-Language model services can retry difficult requests with a larger model. We introduce Select, a framework that separates conformal calibration from spending.
-
-### 实验/数据
-In paired replays of 12,937 prompts across nine datasets, Select raised mean net utility from 1.19 to 2.59 while increasing mean calls from 4.15 to 9.27 at the largest cap and a price of 0.20 correct answers per call.
-
-### 结果
-未在摘要中明确给出。
-
-### 结论/启示（面向电商发券、定价、营销算法等应用）
-When we checked all caps and prices jointly, both policies offered a failing choice on exactly the same 5\% of batches.
-
-### 8. How much set theory does a model of mathematics require?
-
-- 作者：Mihai Prunescu, Radu Negulescu｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.49117v1
+- 作者：Jose I. Liberati｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.51161v1
 
 > 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Which axioms suffice for a set to interpret all parameter-free definitions whose values stabilize in the cumulative hierarchy? In ZFC let $u$ be the first height realizing all eventual sentences and $s$ their least common stabilization height.
+We classify the units for the filtered tensor product of Lie conformal modules on a class of finite-rank modules defined by saturation of the filtration. The initial level of a unit is a finite-dimensional commutative algebra.
 
 ### 方法
-A countable transitive countermodel admits ordinary $Π_2$-Collection with parameters on exactly its internally countable domains.
+未在摘要中明确给出。
 
 ### 实验/数据
-未在摘要中明确给出。
+We determine all unit data for the Virasoro conformal algebra.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We also determine the Collection and Replacement bounds for obtaining higher levels that recognize the eventual codes, and compare the consistency strengths of requiring finitely many, a sequence, or unboundedly many such levels.
+We also construct the right adjoint at a fixed lower filtration bound, prove coherence after saturation under a generation hypothesis, and exhibit a difference between finite and infinite rank for dinatural maps in the direction opposite to scalar evaluation.
 
-### 9. Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion
+### 6. Dynamical Renormalization and MLC
 
-- 作者：Benito van der Zander｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**4.50**
-- 链接：https://arxiv.org/abs/2612.49087v1
+- 作者：Dzmitry Dudko, Jeremy Kahn, Mikhail Lyubich｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.51121v1
 
-> 命中：hit_method=['instrumental variables']
+> 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables.
+In this Note we outline our 35 years long program on the MLC Conjecture to which we are now putting final touches. We view it as part of a general Dynamical Renormalization Theory in complex dimension one.
 
 ### 方法
-In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. We give the first complete graphical criterion for the number of solutions of every effect in these models.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -204,75 +138,79 @@ In a linear structural causal model, every directed edge carries a direct causal
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We also compute all solutions: a unique one is a rational function of the covariances, while two require a square root.
+It implies Combinatorial Rigidity, which is equivalent to MLC (see §6), and provides a foundation for a complete Renormalization Theory in complex dimension one.
 
-### 10. AnthroVLA: Towards Human-Like Whole-Body Intelligence
+### 7. Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading
 
-- 作者：Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu 等｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49157v1
+- 作者：Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin, Shengze Xu, Tieyong Zeng｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.51113v1
+
+> 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously.
+Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions.
 
 ### 方法
-We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI.
+Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs.
 
 ### 实验/数据
-Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.
+未在摘要中明确给出。
 
 ### 结果
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.
+Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.
+Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.
 
-### 11. In-context calibration enables universal motor decoding across individuals, tasks and species
+### 8. Filtered Tensor Products of Lie Conformal Modules II: Associativity, Obstructions and the Pentagon
 
-- 作者：Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song, Michael Häusser, Zhiguo Zhang 等｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49156v1
+- 作者：Jose I. Liberati｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**4.50**
+- 链接：https://arxiv.org/abs/2612.51076v1
+
+> 命中：hit_abstract=['CATE']
 
 ### 背景/问题
-Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes.
+A change of parentheses in the filtered tensor product of Lie conformal modules can change the rank. We identify the two submodules that obstruct the canonical change of variables and reduce their vanishing to finitely many coefficient equalities when the filtrations are specified by degrees on finite generating sets.
 
 ### 方法
-By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.
+We identify the two submodules that obstruct the canonical change of variables and reduce their vanishing to finitely many coefficient equalities when the filtrations are specified by degrees on finite generating sets. With the zero module included, fourth-power ranks identify the largest tensor-closed full subcategory of this class with an invertible associator.
 
 ### 实验/数据
-Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.
+An abelian example separates canonical associativity from trilinear universality for targets in $\mathcal C_1$ ($F_0=0$).
 
-### 12. The maximal abelian cover of a graph has the largest spectrum and, often, no gaps
+### 9. Topological aspects of Anosov representations
 
-- 作者：Gregory Berkolaiko, Dan S. Borgnia, Matthew Faust｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49153v1
+- 作者：Fanny Kassel, Alexander Nolte｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51195v1
 
 ### 背景/问题
-Consider a periodic Schrödinger operator on a cover of a finite graph $G$, that is, the lift of a weighted adjacency operator with a potential on the vertices of $G$. Among the abelian covers, it is well known from Floquet theory that the maximal one, $G^\mathrm{ab}$, has the largest spectrum and contains the spectrum of all other abelian covers.
+Let $Γ$ be the fundamental group of a closed orientable surface of genus $g\geq 2$. We prove a general formula that relates the characteristic invariant of an Anosov representation of $Γ$ into a real semisimple Lie group to the homotopy type of its limit curve.
 
 ### 方法
-未在摘要中明确给出。
+In the process, we establish strong constraints on homotopy types of limit curves of Anosov representations and build a framework for understanding eigenvalue-sign data for these representations.
 
 ### 实验/数据
-The proofs are based on eigenvector oscillation theorems and on a local-to-global principle: for generic data, the Morse index of a critical point of a magnetic band bounds the number of eigenvalues below and above the critical value for every choice of edge unitaries.
+In the process, we establish strong constraints on homotopy types of limit curves of Anosov representations and build a framework for understanding eigenvalue-sign data for these representations.
 
 ### 结果
-Consider a periodic Schrödinger operator on a cover of a finite graph $G$, that is, the lift of a weighted adjacency operator with a potential on the vertices of $G$.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-The proofs are based on eigenvector oscillation theorems and on a local-to-global principle: for generic data, the Morse index of a critical point of a magnetic band bounds the number of eigenvalues below and above the critical value for every choice of edge unitaries.
+We also obtain some new settings in which every Gromov hyperbolic group admitting an Anosov representation is virtually a surface group or a free group.
 
-### 13. On the asymptotic expansion of quantum invariants related to surgeries of Whitehead link III: the Reshetikhin-Turaev invariants at the root of unity exp(4 pi sqrt(-1)/r)
+### 10. A counterexample to the Heppes-Lenz conjecture on coverings of the plane
 
-- 作者：Qingtao Chen, Shengmao Zhu｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49150v1
+- 作者：Alexander Tolmachev｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51190v1
 
 ### 背景/问题
-Let $M$ be a closed $3$-manifold obtained by rational surgery on both components of the Whitehead link. For slopes $p_j/q_j$ in the meridian and preferred longitude marking, assume $(p_j+2q_j)^2+4q_j^2\ge157$ for $j=1,2$.
+We disprove the planar Heppes-Lenz conjecture, posed by Heppes in 1998 following work of Lenz in 1956. It asserts that disks minimize the number of convex bodies of diameter at most one needed per unit area to cover the plane.
 
 ### 方法
 未在摘要中明确给出。
@@ -284,18 +222,18 @@ Let $M$ be a closed $3$-manifold obtained by rational surgery on both components
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We obtain an asymptotic expansion to all orders as $r$ tends to infinity through odd integers.
+This disproves Filimonov's 2010 conjecture that the optimal leading constant is $\sqrt{2π/(3\sqrt{3})}$.
 
-### 14. Steering and certified editing with nearest prototypes
+### 11. Unknotting by 4-moves
 
-- 作者：Akshay Balsubramani｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49148v1
+- 作者：Jun Ueki｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51185v1
 
 ### 背景/问题
-Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes.
+Nakanishi conjectured in 1979 that every knot is unknotted by 4-moves, each of which inserts or removes four half twists between two arcs. We verify the conjecture for all prime knots with at most 14 crossings, for all 2-cables of the figure-eight knot and of the torus knots $T(2,5)$ and $T(2,7)$, and for six torus knots.
 
 ### 方法
-Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. One run of the unedited model shows which prompts are reached by an edit.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -304,95 +242,95 @@ Editing a fact in a language model, or steering its hidden states, can disturb a
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-In two 7B models, with $95\%$ of these labels kept on average, this prediction and the model's confidence together allow more of the harmless pushes than the confidence alone.
+We also prove that such moves change $K$ into a knot with trivial Alexander polynomial if and only if $Δ_K(t)\equiv1$ modulo $2$.
 
-### 15. The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes
+### 12. Asymptotically optimal sequential unitary transposition
 
-- 作者：Xiaochuan Cheng, Juven Wang, Haiqi Wu｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49147v1
+- 作者：Dmitry Grinko, Seiseki Akibue, Michał Studziński, Satoshi Yoshida, Mio Murao, Maris Ozols｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51182v1
 
 ### 背景/问题
-We realize the full diagonal Clifford hierarchy of a single logical qudit of arbitrary prime dimension $p$ using a family of two-dimensional quantum double codes. Our construction is based on a cyclotomic family of finite $p$-groups $G_{p,r}$, indexed by an integer $r \geq 1$, and encodes a logical qudit on a triangular patch with three gapped boundaries.
+How many forward queries to an unknown $d$-dimensional unitary are needed to implement its transpose? We prove that exact deterministic transposition requires $(1/4+o(1))d\ln d$ sequential queries.
 
 ### 方法
 未在摘要中明确给出。
 
 ### 实验/数据
-By coupling a symmetry-protected topological (SPT) layer on a spatial slice to the bulk gauge field and incorporating compatible boundary counterterms, we extend the accessible diagonal hierarchy by exactly one level within the same code.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Varying $r$ realizes every diagonal gate at any finite level of the hierarchy.
+We express the optimal fidelity after $n$ queries as a maximum over probability flows on Bratteli diagram.
 
-### 16. Loocas: a skillful small looped neural network for global weather forecasting
+### 13. Clio: Long Video Generation with Memory Caching
 
-- 作者：Zhanxiang Hua, Chengqian Ma｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49145v1
+- 作者：Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian, Ali Najar, Ali Behrouz｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51179v1
 
 ### 背景/问题
-A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters.
+Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive.
 
 ### 方法
-A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse.
+Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism.
 
 ### 实验/数据
-In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random.
+By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens.
 
 ### 结果
-未在摘要中明确给出。
+Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Project page: https://zhanxianghua.github.io/loocas/
+Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.
 
-### 17. Spacetime states, temporal entanglement and the Unruh effect
+### 14. Hyperbolicity of Compact Complex Manifolds under a Two-Plane Curvature Condition
 
-- 作者：L. Manzo, N. L. Diaz｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49144v1
+- 作者：Xiangsen Qin, Yuanhong Tian｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51168v1
 
 ### 背景/问题
-We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction.
+Let $X$ be a compact complex manifold of dimension $n\ge2$ which is either Kähler or of algebraic dimension at least $n-2$. Suppose that the two-plane curvature condition on $\bigwedge^2T^{1,0}X$ holds with a potential $\varphi\in C^2(X\setminus Z_\varphi,\mathbb{R})$ bounded from above, where $Z_\varphi$ is a proper closed analytic subset of $X$.
 
 ### 方法
-To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction.
-
-### 实验/数据
-Using their discrete index, we recover Unruh thermality, the thermofield double state as a time-reversed spacetime state, and the usual Unruh modes.
-
-### 结果
 未在摘要中明确给出。
 
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+We assume that for any holomorphic foliation by curves on a projective manifold there exists a proper modification covered by finite abelian quotient charts such that, at each singularity in these charts, the linear part of a local generator of the lifted foliation has a nonzero eigenvalue.
+
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Taken together, our results show that the standard canonical description of the Unruh effect captures only one aspect of a much richer structure of quantum correlations in spacetime.
+When $\dim Z_\varphi\le2$, we also prove that $X$ is Kobayashi hyperbolic provided that all irreducible curves in $X$ and all surface components of $Z_\varphi$ are of general type.
 
-### 18. The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5)
+### 15. The uncomputability of Gaussian network capacity
 
-- 作者：Bryce T. Bolin, Larry Denneau, Roberto Bonamico, Dimitrios Athanasopoulos, Marco Micheli, David J. Tholen, Josef Hanuš, Richard J. Wainscoat 等｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49143v1
+- 作者：Robin Wydaeghe｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51166v1
 
 ### 背景/问题
-We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\circ$.
+We construct a finite Gaussian relay network whose capacity is a noncomputable real number. One source sends one message to one destination.
 
 ### 方法
-We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025.
+More generally, the capacities of finite acyclic networks in this model with unit power at every transmitter are exactly the finite limits of computable nondecreasing sequences of nonnegative rational numbers.
 
 ### 实验/数据
-Pooling retrograde solutions gives $a/b=1.12\pm0.03$ and $c/b=0.56^{+0.09}_{-0.10}$ (16th-84th bootstrap percentiles).
+未在摘要中明确给出。
 
 ### 结果
-We favor the C complex and find no significant 1 $μ$m band.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-At the planned 2034 rendezvous, Tianwen-2 will test the spin period and search for renewed activity.
+Both orders are optimal, even if we give the algorithm an explicit formula for the cut-set bound.
 
-### 19. UNICA: Bootstrapping Feynman Integrals from Differential Equations
+### 16. The core recognizes the normal subgroups of Thompson's group $F$
 
-- 作者：Johannes M. Henn｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49138v1
+- 作者：Gili Golan｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51163v1
 
 ### 背景/问题
-Differential equations fix the kinematic dependence of Feynman integrals but leave boundary constants free. Computing these is a bottleneck.
+The core of a subgroup $H$ of Thompson's group $F$ is an analogue of the Stallings core of a subgroup of a free group. Unlike the Stallings core, the core of $H$ accepts more than $H$: it accepts all the piecewise-$H$ functions in $F$.
 
 ### 方法
 未在摘要中明确给出。
@@ -404,118 +342,118 @@ Differential equations fix the kinematic dependence of Feynman integrals but lea
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-In most tests UNICA is faster than AMFlow, and much faster for known equations.
+It also implies that every weakly maximal subgroup of $F$ which is not normal in $F$ is closed.
 
-### 20. Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges
+### 17. Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design
 
-- 作者：Hewei Frederic Jia｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49135v1
+- 作者：Ellen Meyer, Caleb Dahlke, Xun Huan｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51162v1
 
 ### 背景/问题
-Fuzzy-sphere saddles of the polarized IKKT matrix model are conjectured to be dual to smooth type IIB geometries determined by an electrostatic potential. We test this duality at order $α'^3$, comparing the planar free energy against the recently completed tree-level correction to type IIB supergravity.
+Bayesian optimal experimental design typically maximizes the expected information gain (EIG), which averages the information gain over all possible outcomes. However, a design that is highly informative on average can still have a sizable chance of an uninformative outcome.
 
 ### 方法
-Fuzzy-sphere saddles of the polarized IKKT matrix model are conjectured to be dual to smooth type IIB geometries determined by an electrostatic potential. On the matrix model side, Wiener-Hopf factorization localizes the $ζ(3)$ correction to the edges of each eigenvalue density.
+We propose a risk-aware criterion, the conditional value-at-risk (CVaR) information gain, or CVaR-IG, which averages the information gain over the least informative $1-α$ fraction of outcomes. We show that the CVaR-IG is also the smallest mean information gain over all models obtained from reweighting the prior and likelihood within a bound set by $α$. We develop a nested Monte Carlo estimator with different sample reuse strategies, and we bound its bias from below and its variance from above.
 
 ### 实验/数据
-未在摘要中明确给出。
+Bayesian optimal experimental design typically maximizes the expected information gain (EIG), which averages the information gain over all possible outcomes. We demonstrate our approach on a linear-Gaussian benchmark, a nonlinear test problem, and a sensor placement problem for contaminant source detection in domains obstructed by buildings.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Using a variational argument and cluster additivity, we argue that boundary and backreaction terms cancel the remaining puncture contribution.
+We demonstrate our approach on a linear-Gaussian benchmark, a nonlinear test problem, and a sensor placement problem for contaminant source detection in domains obstructed by buildings.
 
-### 21. Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
+### 18. Neutrino Mass Sum Rules from Koide-Constrained Lepton Textures
 
-- 作者：Liwei Zhu, Sen Wang, Leyan Zhou, Yunfei Bao, Miao Kang, Jie Wang, Sanping Zhou｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49133v1
+- 作者：Ibragim Alikhanov｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51154v1
 
 ### 背景/问题
-Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations.
+Recently, Strumia and, independently, Saad constructed lepton mass textures by imposing Koide-type constraints. We show that their strict requirements endow the neutrino mass spectrum resulting from full-rank mass matrices with a remarkably high degree of algebraic symmetry, generating a set of useful mass sum rules.
 
 ### 方法
-This motivates \textbf{A2G} (\textbf{A}gents to \textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen.
+Confronting these relations with JUNO data yields $m_1 \simeq 16.94~\mathrm{meV}$, $\sum m_ν\simeq 88.82~\mathrm{meV}$, $m_β\simeq 19.06~\mathrm{meV}$, and $m_{ββ} \in [4.53, 18.43]~\mathrm{meV}$ ($1σ$), making the framework directly falsifiable at JUNO, DUNE, Hyper-Kamiokande, cosmological surveys (DESI, Euclid, CMB-S4), and tonne-scale $0νββ$-decay experiments.
 
 ### 实验/数据
-Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. This motivates \textbf{A2G} (\textbf{A}gents to \textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration.
+Confronting these relations with JUNO data yields $m_1 \simeq 16.94~\mathrm{meV}$, $\sum m_ν\simeq 88.82~\mathrm{meV}$, $m_β\simeq 19.06~\mathrm{meV}$, and $m_{ββ} \in [4.53, 18.43]~\mathrm{meV}$ ($1σ$), making the framework directly falsifiable at JUNO, DUNE, Hyper-Kamiokande, cosmological surveys (DESI, Euclid, CMB-S4), and tonne-scale $0νββ$-decay experiments.
 
 ### 结果
-To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.
+Confronting these relations with JUNO data yields $m_1 \simeq 16.94~\mathrm{meV}$, $\sum m_ν\simeq 88.82~\mathrm{meV}$, $m_β\simeq 19.06~\mathrm{meV}$, and $m_{ββ} \in [4.53, 18.43]~\mathrm{meV}$ ($1σ$), making the framework directly falsifiable at JUNO, DUNE, Hyper-Kamiokande, cosmological surveys (DESI, Euclid, CMB-S4), and tonne-scale $0νββ$-decay experiments.
 
-### 22. The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code
+### 19. Bootstrapping 2d unitary rational CFTs
 
-- 作者：Aditi Patodiya｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49132v1
+- 作者：Ning Su｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51149v1
 
 ### 背景/问题
-Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence.
+We study the reconstruction program for two-dimensional unitary rational conformal field theories. A key step is to find all possible chiral partition functions for given modular matrices $S$, $T$ and central charge $c$.
 
 ### 方法
-A family of benchmarks now reports how often models earn that evidence. We measure that price on a 30-task, difficulty-stratified pilot of the vericoding benchmark's three verifier ecosystems (Dafny, Verus, Lean 4), across seven hosted models and three prompting regimes, under list-price token metering with every interval task-clustered. Showing the model the formal specification is the cheapest intervention in the study: prompting from the natural-language description alone almost never produced verifier-accepted Verus or Lean code, and every apparent Lean success under that regime had silently dropped the required theorem, a failure a spec-integrity audit catches and acceptance rates alone do not.
+We develop a numerical bootstrap method for this problem, including an integer scan algorithm that systematically imposes the integrality condition on the coefficients of the partition functions.
 
 ### 实验/数据
-未在摘要中明确给出。
+We study the reconstruction program for two-dimensional unitary rational conformal field theories. The method works even for modular data of high rank. We apply it to modular data of rank 11 and 12 for which no realization was known.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We propose cost per verifier-accepted function, reasoning tokens included, as the quantity benchmarks should report beside acceptance: it prices a repair round against the acceptance it buys, and it ranks models in the order their delivered dollars fall rather than the order the price list assigns.
+For the rank 11 modular data at $c=32/5$ we find exactly two partition functions, and we construct a chiral algebra that realizes one of them, as a coset of $SU(3)_1\times(E_7)_1$.
 
-### 23. How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?
+### 20. Proof of the Belinski-Khalatnikov-Lifshitz conjecture
 
-- 作者：Iulia Moroz, Oleg Kalashev｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49128v1
+- 作者：Bruno Le Floch, Philippe G. LeFloch｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51146v1
 
 ### 背景/问题
-We constrain the fraction of ultrahigh-energy cosmic rays that each of six active galaxies within 10 megaparsecs (Mpc) could contribute to the 2635 events recorded by the Pierre Auger Observatory at energies of 32 exaelectronvolts (EeV) and above. We use a graph neural network to compare the measured energies and arrival directions with simulations in which one galaxy contributes events and the rest come from an isotropic background with the fitted Auger spectrum.
+We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity.
 
 ### 方法
-For Centaurus A the one-sided $2σ$ lower bound exceeds 1% of the sample in every model tested, after accounting for all six candidates. The upper bound, taken as the median over five realisations of the turbulent field, is about 8% or 12%, depending on the Galactic magnetic field model.
+This conjecture describes the generic fate of observers approaching a cosmological singularity. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.
 
 ### 实验/数据
-We use a graph neural network to compare the measured energies and arrival directions with simulations in which one galaxy contributes events and the rest come from an isotropic background with the fitted Auger spectrum. The upper bound, taken as the median over five realisations of the turbulent field, is about 8% or 12%, depending on the Galactic magnetic field model.
+On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Magnetic deflections allow a single source to produce all three responses in the Centaurus region, so the three bounds describe alternative explanations of the same excess.
+For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.
 
-### 24. When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?
+### 21. A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data
 
-- 作者：Hao Song｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49127v1
+- 作者：Zhiwei Pan, Yue Shen, Ming-Yang Zhuang, Qiaoya Wu, Jason Reeves, Feige Wang, Yilun Ma, Alex Kiely｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51144v1
 
 ### 背景/问题
-Under what conditions can a finite-depth local unitary (FDLU) circuit convert a translation-invariant topological Calderbank-Shor-Steane (CSS) code on cyclic $\mathbb Z_N$ qudits into decoupled toric codes? We prove that whenever a stable decomposition exists, one can be chosen in which all circuit rounds and all toric factors preserve translations after a common finite coarse graining.
+We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \mathrm{arcmin}^2$ with full imaging coverage from all facilities.
 
 ### 方法
-未在摘要中明确给出。
+We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting.
 
 ### 实验/数据
-未在摘要中明确给出。
+We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.
 
 ### 结果
-未在摘要中明确给出。
+To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting.
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Yet the converse fails: a translation-preserving FDLU connects two six-dimensional qubit codes whose integral profiles differ even when both sectors are combined.
+We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.
 
-### 25. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs
+### 22. Induced representations of operator spaces: The discrete case I
 
-- 作者：Renwei Deng, Yang He, Linyi Li｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49125v1
+- 作者：Nazmul Alam, David P. Blecher｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51141v1
 
 ### 背景/问题
-Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out.
+Given a discrete group $G$, a central subgroup $H\le G$, and an operator space $X$ equipped with a central action of $H$ by complete isometries, we construct an operator space $X_G$ equipped with an induced action of $G$ (in the sense of the famous theory of `induced representations'). This generalizes the finite group case introduced by one of the authors and Kalantar, and in particular the complexification of a real operator space.
 
 ### 方法
-We present FocusBranch 2, a re-engineered implementation that accelerates every stage of the verification process.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -524,38 +462,38 @@ We present FocusBranch 2, a re-engineered implementation that accelerates every 
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Among the 389 instances left unresolved by FocusBranch, FocusBranch 2 verifies 218 and refutes 29.
+In the sequel paper we give conditions under which every reasonable $G$-ification of $X$ is standard, and investigate many other aspects of the $G$-ification for $G$ discrete.
 
-### 26. Optimizing Differentially Private Inference for Heterogeneous Data Partitions
+### 23. Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes
 
-- 作者：M. Amin Rahimian, Marios Papachristou, Yuxin Liu｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49124v1
+- 作者：Hong-Xu Liu, Zi-Xuan Yi, Hong-Jian He｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51138v1
 
 ### 背景/问题
-We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\varepsilon_i$-differential privacy.
+We study the mechanism of topological mass generation in 3d topologically massive gravity (TMG). We establish a Topological Graviton Equivalence Theorem (TGRET) to uncover this mechanism.
 
 ### 方法
-未在摘要中明确给出。
+We present the BRST quantization of the WTMG and prove the TGRET to all loop orders for the first time.
 
 ### 实验/数据
-未在摘要中明确给出。
+We formulate TMG in Weyl-transformed variables by introducing a compensating (unphysical) dilaton field that decouples in unitary gauge. In the Weyl-transformed TMG (WTMG), the massive graviton has one physical degree of freedom, which will be transferred to the dilaton field in the massless limit.
 
 ### 结果
-Each threshold solves Huber's robust-location equation and increases strictly with $n_i\varepsilon_i^2$.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Under record-level adjacency, we establish the minimax mean-squared error rate $(1+\sum_{i=1}^m\min\{n_i,n_i^2\varepsilon_i^2\})^{-1}$ over all estimators and all mechanisms that operate independently across centers and satisfy each center's privacy budget.
+In particular, the four-point and five-point graviton amplitudes respectively exhibit substantial high-energy cancellations at tree level, $E^{12}\to E^1$ and $E^{15}\to E^0$, in TMG.
 
-### 27. An Optimal Memory Lower Bound for Learning Parity with Noise
+### 24. Independent Words are Freely Separated
 
-- 作者：Alexander A. Sherstov, Andrey A. Storozhenko｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49123v1
+- 作者：Yotam Shomroni, Noam Ta Shma｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51134v1
 
 ### 背景/问题
-In the parity learning problem, an unknown vector $x\in\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations.
+Every word $w$ in a free group $\mathbf{F}$ defines, for each finite group $G$, a $G$-valued random variable, by substitution of independent, uniformly random $G$-elements in the letters. Evidently, if two words $w_1$ and $w_2$ share no letters, they define independent variables.
 
 ### 方法
-Our method applies more generally to an arbitrary concept class, given by a matrix with $\pm1$ entries whose columns are the concepts and whose rows are the questions that a sample can ask.
+未在摘要中明确给出。
 
 ### 实验/数据
 未在摘要中明确给出。
@@ -564,64 +502,124 @@ Our method applies more generally to an arbitrary concept class, given by a matr
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-As an application, we obtain a memory lower bound for learning sparse parities with noise that is tight up to a logarithmic factor.
+The proof uses the asymptotics of the right Möbius inversion, developed by Puder and Parzanchevski, and algebraic extensions.
 
-### 28. GraphSim: A Library for GNN-based Rigid-Body Physics Prediction
+### 25. Optimal fermionic overlap estimation without classical shadows
 
-- 作者：Zongyao Yi, Joachim Hertzberg, Martin Atzmueller｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49119v1
+- 作者：Aaron Fitzpatrick, Gerardo Adesso, Aaron Miller, Guillermo García-Pérez｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51129v1
 
 ### 背景/问题
-Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark.
+Many quantum algorithms for chemistry and materials need only the overlaps of a trial state, prepared on a quantum computer, with many classically known Slater determinants, often chosen only after the experiment. Most approaches to overlap estimation rely on some classical shadow variant.
 
 ### 方法
-We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as baselines for new methods.
+Most approaches to overlap estimation rely on some classical shadow variant. Equinox offers four advantages over shadow-based approaches: (i) entangling-gate-free measurement, versus $O(n^2)$ gates for standard fermionic shadows; (ii) optimal-on-average estimator variance that does not grow with system size; (iii) orders-of-magnitude faster, numerically stable classical post-processing, with faster quantum hardware execution; and (iv) no ancilla needed even for odd particle numbers.
 
 ### 实验/数据
-Furthermore, the pipeline is designed for batched simulation in practical robotics use cases, such as sampling-based MPC and filtering. For the rigid-fall scenario, we adapt the Kubric MOVi dataset generator for training and develop a physical plausibility probe suite for evaluation, extending the evaluation metrics beyond trajectory-level accuracy. To demonstrate its application on robotic manipulation, GraphSim integrates the simulation pipeline with an MPC agent and a particle filter for control and state estimation in a peg insertion task.
+Many quantum algorithms for chemistry and materials need only the overlaps of a trial state, prepared on a quantum computer, with many classically known Slater determinants, often chosen only after the experiment. For a $20$-qubit H$_{10}$ trial state, Equinox recovers the noiseless quantum-classical auxiliary-field quantum Monte Carlo (QC-AFQMC) and tailored coupled-cluster energies within statistical error, whereas matchgate shadows with the same number of shots cannot resolve even the largest overlaps.
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Code and datasets are publicly available as open source.
+For a stretched $24$-qubit H$_{12}$ chain, Equinox resolves overlaps in circuits of up to $415$ two-qubit gates, and QC-AFQMC converges to $0.9\pm2.9$ mHa below the active-space density matrix renormalisation group energy.
 
-### 29. Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models
+### 26. The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings
 
-- 作者：Tongyao Zhu, Wai Hong Teh, Timothy Baldwin, Min-Yen Kan｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49111v1
+- 作者：Clayton Mizgerd｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51126v1
 
 ### 背景/问题
-Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops.
+We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ>0$ and every integer $q \ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C > 0$, yielding polynomial mixing with an absolute exponent.
 
 ### 方法
-Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. We observe uneven forgetting across loops with four different unlearning objectives and in four of the five model families we study.
+未在摘要中明确给出。
 
 ### 实验/数据
-Our controlled experiments show that weight sharing facilitates cross-loop transfer.
+未在摘要中明确给出。
 
 ### 结果
-On Ouro-2.6B, LoopNPO achieves consistent forgetting across all four loops and outperforms last-loop NPO on the TOFU retain set.
+未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-We therefore suggest supervising a few early loops and one deeper loop during unlearning, and evaluating forgetting at every loop users can query.
+The lower bound is from a bipartite construction.
 
-### 30. On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates
+### 27. LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
 
-- 作者：Zhaohui Yang, Ruiyun Zhang, Yingjian Liu, Yuan Xie｜年份：2026｜发布时间：2026-12-30｜来源：arxiv｜相关度分：**2.50**
-- 链接：https://arxiv.org/abs/2612.49110v1
+- 作者：Ciem Cornelissen, Sam Leroux, Pieter Simoens｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51122v1
 
 ### 背景/问题
-Exact synthesis of an arbitrary three-qubit unitary using CNOT and single-qubit gates requires 14 CNOTs in the worst case---a sharp bound recently proved for two fixed patterns---whereas constructive methods still require at least 17. Here we lower the constructive upper bound to 16 CNOTs and generalize the topological theory of universal 14-CNOT patterns.
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards.
 
 ### 方法
-未在摘要中明确给出。
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent.
 
 ### 实验/数据
-For universality analysis of 14-CNOT circuits, quotienting out single-qubit input gates lowers the mod-two degree calculation from dimension 63 to 54 and shrinks its finite-field recurrence by a factor of $6^3$.
+未在摘要中明确给出。
 
 ### 结果
 未在摘要中明确给出。
 
 ### 结论/启示（面向电商发券、定价、营销算法等应用）
-Extending the analysis to all $3^{14}$ patterns, we prove that 547{,}224 are universal and rule out more than two thirds by parameter bounds, leaving the rest open.
+The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.
+
+### 28. Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking
+
+- 作者：Michael Wozniak, Smriti Nandan Paul｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51120v1
+
+### 背景/问题
+Formations of cooperating chaser spacecraft can support debris removal and on-orbit servicing, but using them requires deciding which chasers dock while the others hold formation. This paper compares three rules for selecting two docking chasers from a formation of eight.
+
+### 方法
+One tube-based robust model predictive controller (TRMPC) guides the docking pair, and a second returns each remaining chaser to its station.
+
+### 实验/数据
+A linearized Kalman filter estimates the relative states before assignment, and the closed-loop simulations start from the estimated state.
+
+### 结果
+The COV cost is therefore a useful criterion for assigning docking roles, and fleet-wide separation requires better prediction of neighboring spacecraft.
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+The COV cost is therefore a useful criterion for assigning docking roles, and fleet-wide separation requires better prediction of neighboring spacecraft.
+
+### 29. Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs
+
+- 作者：Serge Gaspers｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51118v1
+
+### 背景/问题
+We count the vertex sets of a graph with $n$ vertices that induce connected subgraphs, by size and by total cost for polynomially bounded integer vertex costs, in time $2^{O(n(\log\log n)^2/\sqrt{\log n})}$, independently of the number of edges. More generally, for a Ring CSP whose Boolean variables sit on the vertices, we compute the partition function, the sum over all assignments of the product of the constraint values, by the number of components of the subgraph induced by the vertices whose variable is set to $1$.
+
+### 方法
+未在摘要中明确给出。
+
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+All algorithms are deterministic, use polynomial space and build on our adaptation to Ring CSPs of a theorem of Tandon, for integer variables and constraints that compare them.
+
+### 30. Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+
+- 作者：Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao｜年份：2026｜发布时间：2026-12-31｜来源：arxiv｜相关度分：**2.50**
+- 链接：https://arxiv.org/abs/2612.51117v1
+
+### 背景/问题
+State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal.
+
+### 方法
+State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order.
+
+### 实验/数据
+未在摘要中明确给出。
+
+### 结果
+未在摘要中明确给出。
+
+### 结论/启示（面向电商发券、定价、营销算法等应用）
+Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.
